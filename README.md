@@ -11,6 +11,8 @@ run as streaming pipelines on an ESP32-S3 with raw HYPSO-1 captures, and
 evaluation measures compression, memory, and whether the chip keeps up with the
 sensor at 22 frames/s.
 
+## Github Link: https://github.com/winterdew/DIP_HypeDC
+
 ## Results
 
 The Golomb-Rice version of HSC runs in real time on both cores of the ESP32-S3,
