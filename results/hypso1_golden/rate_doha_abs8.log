@@ -1,0 +1,7 @@
+3-D integer datasets: [('products/dn', (956, 684, 120), dtype('uint16'))]
+using products/dn: shape (956, 684, 120) dtype uint16 min 271 max 36855
+cube X=684 Y=956 B=120, D=16 bits, abs_limit=8
+  frames    0-  43: 2.949 bits/sample -> 0.666 MB/s at 22 fps  (44 s)
+  frames  440- 483: 3.850 bits/sample -> 0.869 MB/s at 22 fps  (45 s)
+  frames  880- 923: 3.822 bits/sample -> 0.863 MB/s at 22 fps  (48 s)
+SUMMARY doha-l1a.nc abs=8: mean 3.540 bits/sample = 0.799 MB/s at 22 fps (USB 1.023 MB/s, 78% used); worst 2 s chunk 0.869 MB/s; output queue needed 0.00 MB

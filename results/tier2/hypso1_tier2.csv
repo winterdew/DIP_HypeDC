@@ -1,0 +1,101 @@
+cube,base,variant,mode,bytes,bps,max_err,bound_ok,laptop_msps
+doha,A2,base,lossless,77824713,7.9344,0,yes,18.3
+doha,A2,base,abs=8,38121818,3.8866,8,yes,15.9
+doha,A2,P=2,lossless,78227219,7.9754,0,yes,17.8
+doha,A2,P=2,abs=8,38520369,3.9272,8,yes,15.5
+doha,A2,update every 2,lossless,77863081,7.9383,0,yes,17.4
+doha,A2,update every 2,abs=8,38165260,3.891,8,yes,14.5
+doha,A2,k per line,lossless,78111639,7.9636,0,yes,15.3
+doha,A2,k per line,abs=8,38321455,3.9069,8,yes,12.3
+doha,A2,all three,lossless,78568360,8.0102,0,yes,19.7
+doha,A2,all three,abs=8,38784855,3.9542,8,yes,16.8
+doha,C2,base,lossless,77550372,7.9064,0,yes,6.3
+doha,C2,base,abs=8,37569122,3.8302,8,yes,8.9
+doha,C2,P=2,lossless,77947346,7.9469,0,yes,6.2
+doha,C2,P=2,abs=8,37972997,3.8714,8,yes,8.3
+doha,C2,update every 2,lossless,77585682,7.91,0,yes,4.7
+doha,C2,update every 2,abs=8,37615558,3.835,8,yes,7.2
+doha,C2,k per line,lossless,77582883,7.9097,0,yes,5.0
+doha,C2,k per line,abs=8,37600155,3.8334,8,yes,7.0
+doha,C2,all three,lossless,78008703,7.9531,0,yes,5.8
+doha,C2,all three,abs=8,38049639,3.8792,8,yes,7.7
+palliserIslands,A2,base,lossless,76733890,7.8232,0,yes,18.3
+palliserIslands,A2,base,abs=8,37166212,3.7892,8,yes,16.4
+palliserIslands,A2,P=2,lossless,76966952,7.8469,0,yes,17.5
+palliserIslands,A2,P=2,abs=8,37401646,3.8132,8,yes,15.5
+palliserIslands,A2,update every 2,lossless,76781580,7.828,0,yes,17.2
+palliserIslands,A2,update every 2,abs=8,37217935,3.7944,8,yes,14.6
+palliserIslands,A2,k per line,lossless,77030939,7.8534,0,yes,15.5
+palliserIslands,A2,k per line,abs=8,37389838,3.812,8,yes,12.3
+palliserIslands,A2,all three,lossless,77273049,7.8781,0,yes,19.6
+palliserIslands,A2,all three,abs=8,37629574,3.8364,8,yes,16.7
+palliserIslands,C2,base,lossless,75516208,7.699,0,yes,6.2
+palliserIslands,C2,base,abs=8,36096562,3.6801,8,yes,9.0
+palliserIslands,C2,P=2,lossless,75776519,7.7255,0,yes,6.2
+palliserIslands,C2,P=2,abs=8,36382462,3.7093,8,yes,8.3
+palliserIslands,C2,update every 2,lossless,75568393,7.7043,0,yes,5.1
+palliserIslands,C2,update every 2,abs=8,36152095,3.6858,8,yes,6.3
+palliserIslands,C2,k per line,lossless,75464097,7.6937,0,yes,5.0
+palliserIslands,C2,k per line,abs=8,36068093,3.6772,8,yes,6.0
+palliserIslands,C2,all three,lossless,75759521,7.7238,0,yes,5.1
+palliserIslands,C2,all three,abs=8,36397497,3.7108,8,yes,7.3
+erie,A2,base,lossless,39364683,4.0133,0,yes,21.0
+erie,A2,base,abs=8,23043764,2.3494,8,yes,18.4
+erie,A2,P=2,lossless,39452862,4.0223,0,yes,22.3
+erie,A2,P=2,abs=8,23005577,2.3455,8,yes,17.6
+erie,A2,update every 2,lossless,39417451,4.0187,0,yes,19.9
+erie,A2,update every 2,abs=8,23269069,2.3723,8,yes,15.0
+erie,A2,k per line,lossless,42252201,4.3077,0,yes,17.7
+erie,A2,k per line,abs=8,23894527,2.4361,8,yes,13.5
+erie,A2,all three,lossless,42401164,4.3229,0,yes,20.9
+erie,A2,all three,abs=8,23931369,2.4398,8,yes,16.6
+erie,C2,base,lossless,31849948,3.2472,0,yes,10.1
+erie,C2,base,abs=8,17474435,1.7815,8,yes,9.7
+erie,C2,P=2,lossless,31858000,3.248,0,yes,10.6
+erie,C2,P=2,abs=8,17061699,1.7395,8,yes,12.1
+erie,C2,update every 2,lossless,31962002,3.2586,0,yes,10.5
+erie,C2,update every 2,abs=8,18233621,1.8589,8,yes,11.6
+erie,C2,k per line,lossless,32214094,3.2843,0,yes,8.8
+erie,C2,k per line,abs=8,17798737,1.8146,8,yes,7.8
+erie,C2,all three,lossless,32290478,3.2921,0,yes,8.3
+erie,C2,all three,abs=8,17655773,1.8,8,yes,6.9
+santarem,A2,base,lossless,74950018,7.6413,0,yes,18.6
+santarem,A2,base,abs=8,35317118,3.6006,8,yes,16.7
+santarem,A2,P=2,lossless,75374575,7.6846,0,yes,17.9
+santarem,A2,P=2,abs=8,35733965,3.6431,8,yes,15.8
+santarem,A2,update every 2,lossless,74970396,7.6434,0,yes,18.4
+santarem,A2,update every 2,abs=8,35349015,3.6039,8,yes,14.6
+santarem,A2,k per line,lossless,75029832,7.6494,0,yes,14.8
+santarem,A2,k per line,abs=8,35342813,3.6033,8,yes,11.8
+santarem,A2,all three,lossless,75482467,7.6956,0,yes,19.4
+santarem,A2,all three,abs=8,35789144,3.6488,8,yes,17.0
+santarem,C2,base,lossless,74791338,7.6251,0,yes,6.3
+santarem,C2,base,abs=8,34768985,3.5448,8,yes,8.5
+santarem,C2,P=2,lossless,75197533,7.6665,0,yes,6.7
+santarem,C2,P=2,abs=8,35169253,3.5856,8,yes,9.0
+santarem,C2,update every 2,lossless,74812669,7.6273,0,yes,5.8
+santarem,C2,update every 2,abs=8,34814326,3.5494,8,yes,7.3
+santarem,C2,k per line,lossless,74817912,7.6278,0,yes,5.5
+santarem,C2,k per line,abs=8,34774375,3.5453,8,yes,7.2
+santarem,C2,all three,lossless,75249239,7.6718,0,yes,6.0
+santarem,C2,all three,abs=8,35224700,3.5912,8,yes,6.1
+finnmark,A2,base,lossless,81499938,8.3091,0,yes,18.8
+finnmark,A2,base,abs=8,41659179,4.2472,8,yes,16.6
+finnmark,A2,P=2,lossless,81936719,8.3536,0,yes,17.9
+finnmark,A2,P=2,abs=8,42094321,4.2916,8,yes,15.5
+finnmark,A2,update every 2,lossless,81510799,8.3102,0,yes,17.2
+finnmark,A2,update every 2,abs=8,41677656,4.2491,8,yes,14.5
+finnmark,A2,k per line,lossless,81640748,8.3234,0,yes,15.1
+finnmark,A2,k per line,abs=8,41682141,4.2496,8,yes,12.2
+finnmark,A2,all three,lossless,82085075,8.3687,0,yes,19.9
+finnmark,A2,all three,abs=8,42131585,4.2954,8,yes,16.7
+finnmark,C2,base,lossless,81213143,8.2798,0,yes,6.1
+finnmark,C2,base,abs=8,41258891,4.2064,8,yes,9.0
+finnmark,C2,P=2,lossless,81638279,8.3232,0,yes,6.0
+finnmark,C2,P=2,abs=8,41709424,4.2523,8,yes,7.9
+finnmark,C2,update every 2,lossless,81225636,8.2811,0,yes,4.9
+finnmark,C2,update every 2,abs=8,41279299,4.2085,8,yes,6.3
+finnmark,C2,k per line,lossless,81164654,8.2749,0,yes,4.5
+finnmark,C2,k per line,abs=8,41219383,4.2024,8,yes,6.4
+finnmark,C2,all three,lossless,81599989,8.3193,0,yes,5.5
+finnmark,C2,all three,abs=8,41680860,4.2494,8,yes,6.5

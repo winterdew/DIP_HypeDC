@@ -1,0 +1,231 @@
+experiment,cube,codec,setting,bytes,bps,ratio,max_err,psnr_mean,psnr_min,sam_mean,sam_max,bound_ok,enc_msamples_s,state_bytes
+anchor,doha,CCSDS P=3,lossless,74453242,7.5906,2.1079,0,inf,inf,0.0,0.0,yes,11.7,
+anchor,doha,CCSDS P=3,abs=8,34740136,3.5418,4.5175,8,82.528,82.51,0.02603,0.0702,yes,7.9,
+anchor,doha,CCSDS P=3,abs=32,18446532,1.8807,8.5077,32,71.086,70.855,0.09625,0.2504,yes,8.9,
+anchor,doha,C range P=3,lossless,77813511,7.9332,2.0168,0,inf,inf,0.0,0.0,yes,7.7,5680
+anchor,doha,C range P=3,abs=8,37593910,3.8328,4.1745,8,82.527,82.512,0.02603,0.0697,yes,10.6,5680
+anchor,doha,C range P=3,abs=32,20462659,2.0862,7.6694,32,70.866,70.82,0.09965,0.2681,yes,13.3,5680
+1 reset,doha,C cold reset N=1,lossless,79005250,8.0547,1.9864,0,inf,inf,0.0,0.0,yes,7.5,5680
+1 reset,doha,C cold reset N=1,abs=8,38740137,3.9496,4.051,8,82.529,82.515,0.02603,0.069,yes,8.3,5680
+1 reset,doha,C warm reset N=1,lossless,78857279,8.0396,1.9901,0,inf,inf,0.0,0.0,yes,6.5,5680
+1 reset,doha,C warm reset N=1,abs=8,38596558,3.935,4.0661,8,82.528,82.518,0.02603,0.0683,yes,10.2,5680
+1 reset,doha,C cold reset N=8,lossless,78112994,7.9638,2.0091,0,inf,inf,0.0,0.0,yes,7.7,5680
+1 reset,doha,C cold reset N=8,abs=8,37885352,3.8625,4.1424,8,82.527,82.515,0.02603,0.0697,yes,11.2,5680
+1 reset,doha,C warm reset N=8,lossless,77945380,7.9467,2.0134,0,inf,inf,0.0,0.0,yes,8.1,5680
+1 reset,doha,C warm reset N=8,abs=8,37720682,3.8457,4.1605,8,82.528,82.513,0.02603,0.0697,yes,10.4,5680
+1 reset,doha,C cold reset N=32,lossless,77927547,7.9449,2.0139,0,inf,inf,0.0,0.0,yes,8.0,5680
+1 reset,doha,C cold reset N=32,abs=8,37699497,3.8435,4.1628,8,82.527,82.513,0.02603,0.0697,yes,9.5,5680
+1 reset,doha,C warm reset N=32,lossless,77846039,7.9365,2.016,0,inf,inf,0.0,0.0,yes,7.1,5680
+1 reset,doha,C warm reset N=32,abs=8,37625753,3.836,4.171,8,82.527,82.51,0.02603,0.0697,yes,10.6,5680
+2 P sweep,doha,C range P=1,lossless,79132445,8.0677,1.9832,0,inf,inf,0.0,0.0,yes,8.3,4720
+2 P sweep,doha,C range P=1,abs=8,38904880,3.9664,4.0339,8,82.528,82.517,0.02603,0.0684,yes,11.5,4720
+2 P sweep,doha,CCSDS P=1,lossless,75760123,7.7239,2.0715,0,inf,inf,0.0,0.0,yes,12.6,
+2 P sweep,doha,CCSDS P=1,abs=8,36036590,3.674,4.3549,8,82.528,82.509,0.02603,0.0689,yes,8.4,
+2 P sweep,doha,C range P=5,lossless,77481438,7.8994,2.0255,0,inf,inf,0.0,0.0,yes,7.1,6640
+2 P sweep,doha,C range P=5,abs=8,37257228,3.7984,4.2123,8,82.527,82.517,0.02603,0.0694,yes,9.6,6640
+2 P sweep,doha,CCSDS P=5,lossless,74177948,7.5626,2.1157,0,inf,inf,0.0,0.0,yes,10.7,
+2 P sweep,doha,CCSDS P=5,abs=8,34471946,3.5145,4.5526,8,82.528,82.516,0.02603,0.0687,yes,7.4,
+2 P sweep,doha,C range P=8,lossless,77352010,7.8862,2.0289,0,inf,inf,0.0,0.0,yes,6.4,8080
+2 P sweep,doha,C range P=8,abs=8,37125782,3.785,4.2272,8,82.527,82.516,0.02603,0.0688,yes,8.8,8080
+2 P sweep,doha,CCSDS P=8,lossless,74131599,7.5578,2.117,0,inf,inf,0.0,0.0,yes,9.4,
+2 P sweep,doha,CCSDS P=8,abs=8,34426718,3.5099,4.5586,8,82.528,82.516,0.02603,0.0688,yes,7.6,
+2 P sweep,doha,C range P=15,lossless,77328857,7.8838,2.0295,0,inf,inf,0.0,0.0,yes,5.6,11440
+2 P sweep,doha,C range P=15,abs=8,37103900,3.7828,4.2297,8,82.527,82.517,0.02603,0.0695,yes,7.0,11440
+2 P sweep,doha,CCSDS P=15,lossless,74267152,7.5717,2.1131,0,inf,inf,0.0,0.0,yes,8.3,
+2 P sweep,doha,CCSDS P=15,abs=8,34561785,3.5236,4.5408,8,82.528,82.518,0.02603,0.0702,yes,6.3,
+3 hybrid,doha,hybrid k>=2,lossless,77790765,7.9309,2.0174,0,inf,inf,0.0,0.0,yes,9.1,5680
+3 hybrid,doha,hybrid k>=2,abs=8,37896642,3.8636,4.1412,8,82.527,82.512,0.02603,0.0697,yes,11.6,5680
+3 hybrid,doha,hybrid k>=2,abs=32,20675554,2.1079,7.5905,32,70.866,70.82,0.09965,0.2681,yes,13.2,5680
+3 hybrid,doha,hybrid k>=3,lossless,77790765,7.9309,2.0174,0,inf,inf,0.0,0.0,yes,9.7,5680
+3 hybrid,doha,hybrid k>=3,abs=8,37788482,3.8526,4.153,8,82.527,82.512,0.02603,0.0697,yes,11.7,5680
+3 hybrid,doha,hybrid k>=3,abs=32,20675471,2.1079,7.5905,32,70.866,70.82,0.09965,0.2681,yes,14.0,5680
+4 range2,doha,C range2,lossless,77518515,7.9031,2.0245,0,inf,inf,0.0,0.0,yes,9.1,6394
+4 range2,doha,C range2,abs=8,37536157,3.8269,4.181,8,82.527,82.512,0.02603,0.0697,yes,11.7,6394
+4 range2,doha,C range2,abs=32,20541214,2.0942,7.6401,32,70.866,70.82,0.09965,0.2681,yes,14.1,6394
+5 golomb rule,doha,A2 golomb ccsds-k,lossless,77790761,7.9309,2.0174,0,inf,inf,0.0,0.0,yes,20.4,4320
+5 golomb rule,doha,A2 golomb ccsds-k,abs=8,38086303,3.883,4.1206,8,82.527,82.512,0.02603,0.0697,yes,18.4,4320
+5 golomb rule,doha,A2 golomb ccsds-k,abs=32,21583338,2.2005,7.2712,32,70.866,70.82,0.09965,0.2681,yes,21.4,4320
+anchor,palliserIslands,CCSDS P=3,lossless,74735234,7.6194,2.0999,0,inf,inf,0.0,0.0,yes,11.5,
+anchor,palliserIslands,CCSDS P=3,abs=8,35140646,3.5827,4.466,8,82.548,82.514,0.02718,0.0419,yes,7.8,
+anchor,palliserIslands,CCSDS P=3,abs=32,19399251,1.9778,8.0898,32,71.147,70.857,0.10089,0.152,yes,8.6,
+anchor,palliserIslands,C range P=3,lossless,75716167,7.7194,2.0727,0,inf,inf,0.0,0.0,yes,7.7,5680
+anchor,palliserIslands,C range P=3,abs=8,36108373,3.6813,4.3463,8,82.527,82.516,0.02721,0.0422,yes,10.7,5680
+anchor,palliserIslands,C range P=3,abs=32,19847039,2.0234,7.9073,32,70.866,70.731,0.10419,0.1601,yes,13.3,5680
+1 reset,palliserIslands,C cold reset N=1,lossless,78198180,7.9724,2.0069,0,inf,inf,0.0,0.0,yes,7.3,5680
+1 reset,palliserIslands,C cold reset N=1,abs=8,38531930,3.9284,4.0729,8,82.528,82.513,0.02721,0.0411,yes,8.2,5680
+1 reset,palliserIslands,C warm reset N=1,lossless,76741254,7.8239,2.045,0,inf,inf,0.0,0.0,yes,6.8,5680
+1 reset,palliserIslands,C warm reset N=1,abs=8,37078015,3.7802,4.2326,8,82.528,82.517,0.02721,0.0416,yes,10.3,5680
+1 reset,palliserIslands,C cold reset N=8,lossless,76237717,7.7726,2.0585,0,inf,inf,0.0,0.0,yes,7.5,5680
+1 reset,palliserIslands,C cold reset N=8,abs=8,36618411,3.7333,4.2857,8,82.527,82.513,0.02721,0.0413,yes,11.3,5680
+1 reset,palliserIslands,C warm reset N=8,lossless,75846154,7.7326,2.0691,0,inf,inf,0.0,0.0,yes,8.3,5680
+1 reset,palliserIslands,C warm reset N=8,abs=8,36231028,3.6938,4.3316,8,82.527,82.51,0.02721,0.0419,yes,10.1,5680
+1 reset,palliserIslands,C cold reset N=32,lossless,75892850,7.7374,2.0679,0,inf,inf,0.0,0.0,yes,7.8,5680
+1 reset,palliserIslands,C cold reset N=32,abs=8,36275150,3.6983,4.3263,8,82.528,82.51,0.02721,0.0409,yes,10.2,5680
+1 reset,palliserIslands,C warm reset N=32,lossless,75747993,7.7226,2.0718,0,inf,inf,0.0,0.0,yes,7.4,5680
+1 reset,palliserIslands,C warm reset N=32,abs=8,36138541,3.6844,4.3426,8,82.527,82.51,0.02721,0.0422,yes,10.3,5680
+2 P sweep,palliserIslands,C range P=1,lossless,77099380,7.8604,2.0355,0,inf,inf,0.0,0.0,yes,8.6,4720
+2 P sweep,palliserIslands,C range P=1,abs=8,37582691,3.8316,4.1758,8,82.529,82.518,0.02721,0.0419,yes,11.6,4720
+2 P sweep,palliserIslands,CCSDS P=1,lossless,75554910,7.703,2.0771,0,inf,inf,0.0,0.0,yes,12.4,
+2 P sweep,palliserIslands,CCSDS P=1,abs=8,35940918,3.6642,4.3665,8,82.548,82.517,0.02718,0.0412,yes,8.4,
+2 P sweep,palliserIslands,C range P=5,lossless,75670580,7.7147,2.0739,0,inf,inf,0.0,0.0,yes,7.1,6640
+2 P sweep,palliserIslands,C range P=5,abs=8,36040461,3.6744,4.3545,8,82.528,82.516,0.02721,0.0413,yes,9.2,6640
+2 P sweep,palliserIslands,CCSDS P=5,lossless,75049839,7.6515,2.0911,0,inf,inf,0.0,0.0,yes,10.6,
+2 P sweep,palliserIslands,CCSDS P=5,abs=8,35450935,3.6143,4.4269,8,82.545,82.518,0.02719,0.0417,yes,7.3,
+2 P sweep,palliserIslands,C range P=8,lossless,75767139,7.7246,2.0713,0,inf,inf,0.0,0.0,yes,6.6,8080
+2 P sweep,palliserIslands,C range P=8,abs=8,36102935,3.6808,4.3469,8,82.527,82.513,0.02721,0.0417,yes,8.9,8080
+2 P sweep,palliserIslands,CCSDS P=8,lossless,75630283,7.7106,2.0751,0,inf,inf,0.0,0.0,yes,9.4,
+2 P sweep,palliserIslands,CCSDS P=8,abs=8,36035397,3.6739,4.3551,8,82.542,82.516,0.02719,0.0427,yes,7.5,
+2 P sweep,palliserIslands,C range P=15,lossless,76188003,7.7675,2.0599,0,inf,inf,0.0,0.0,yes,5.5,11440
+2 P sweep,palliserIslands,C range P=15,abs=8,36438615,3.715,4.3069,8,82.527,82.517,0.02721,0.0416,yes,7.1,11440
+2 P sweep,palliserIslands,CCSDS P=15,lossless,77073790,7.8578,2.0362,0,inf,inf,0.0,0.0,yes,7.9,
+2 P sweep,palliserIslands,CCSDS P=15,abs=8,37481511,3.8213,4.187,8,82.539,82.517,0.0272,0.0426,yes,6.4,
+3 hybrid,palliserIslands,hybrid k>=2,lossless,76701907,7.8199,2.0461,0,inf,inf,0.0,0.0,yes,9.2,5680
+3 hybrid,palliserIslands,hybrid k>=2,abs=8,36790172,3.7508,4.2657,8,82.527,82.516,0.02721,0.0422,yes,11.6,5680
+3 hybrid,palliserIslands,hybrid k>=2,abs=32,20277070,2.0673,7.7396,32,70.866,70.731,0.10419,0.1601,yes,13.7,5680
+3 hybrid,palliserIslands,hybrid k>=3,lossless,76701283,7.8198,2.0461,0,inf,inf,0.0,0.0,yes,9.9,5680
+3 hybrid,palliserIslands,hybrid k>=3,abs=8,36573878,3.7288,4.291,8,82.527,82.516,0.02721,0.0422,yes,11.5,5680
+3 hybrid,palliserIslands,hybrid k>=3,abs=32,20242194,2.0637,7.753,32,70.866,70.731,0.10419,0.1601,yes,14.0,5680
+4 range2,palliserIslands,C range2,lossless,75485039,7.6958,2.079,0,inf,inf,0.0,0.0,yes,9.2,6394
+4 range2,palliserIslands,C range2,abs=8,36065259,3.6769,4.3515,8,82.527,82.516,0.02721,0.0422,yes,11.5,6394
+4 range2,palliserIslands,C range2,abs=32,19941085,2.033,7.87,32,70.866,70.731,0.10419,0.1601,yes,14.2,6394
+5 golomb rule,palliserIslands,A2 golomb ccsds-k,lossless,76701905,7.8199,2.0461,0,inf,inf,0.0,0.0,yes,21.1,4320
+5 golomb rule,palliserIslands,A2 golomb ccsds-k,abs=8,37134934,3.786,4.2261,8,82.527,82.516,0.02721,0.0422,yes,18.8,4320
+5 golomb rule,palliserIslands,A2 golomb ccsds-k,abs=32,21351822,2.1769,7.3501,32,70.866,70.731,0.10419,0.1601,yes,20.4,4320
+anchor,erie,CCSDS P=3,lossless,38270240,3.9017,4.1008,0,inf,inf,0.0,0.0,yes,13.0,
+anchor,erie,CCSDS P=3,abs=8,21785334,2.2211,7.2038,8,84.669,82.52,0.00753,0.0473,yes,8.1,
+anchor,erie,CCSDS P=3,abs=32,14782753,1.5071,10.6162,32,73.764,70.852,0.02812,0.1791,yes,9.4,
+anchor,erie,C range P=3,lossless,31764512,3.2384,4.9406,0,inf,inf,0.0,0.0,yes,12.9,5680
+anchor,erie,C range P=3,abs=8,17469900,1.7811,8.9833,8,82.697,81.526,0.00952,0.0453,yes,13.2,5680
+anchor,erie,C range P=3,abs=32,10216891,1.0416,15.3605,32,72.792,69.135,0.03049,0.1736,yes,16.0,5680
+1 reset,erie,C cold reset N=1,lossless,32637632,3.3275,4.8085,0,inf,inf,0.0,0.0,yes,13.0,5680
+1 reset,erie,C cold reset N=1,abs=8,18256643,1.8613,8.5962,8,82.943,82.411,0.00806,0.0469,yes,13.3,5680
+1 reset,erie,C warm reset N=1,lossless,32756725,3.3396,4.791,0,inf,inf,0.0,0.0,yes,13.3,5680
+1 reset,erie,C warm reset N=1,abs=8,18254537,1.8611,8.5971,8,82.595,82.281,0.00925,0.0457,yes,11.7,5680
+1 reset,erie,C cold reset N=8,lossless,32009761,3.2635,4.9028,0,inf,inf,0.0,0.0,yes,10.8,5680
+1 reset,erie,C cold reset N=8,abs=8,18001727,1.8353,8.7179,8,82.749,82.443,0.00918,0.0467,yes,13.2,5680
+1 reset,erie,C warm reset N=8,lossless,31891308,3.2514,4.921,0,inf,inf,0.0,0.0,yes,12.6,5680
+1 reset,erie,C warm reset N=8,abs=8,17444635,1.7785,8.9963,8,82.592,82.187,0.00931,0.0456,yes,12.8,5680
+1 reset,erie,C cold reset N=32,lossless,31853630,3.2475,4.9268,0,inf,inf,0.0,0.0,yes,14.1,5680
+1 reset,erie,C cold reset N=32,abs=8,17876039,1.8225,8.7792,8,82.668,82.355,0.00935,0.0467,yes,14.5,5680
+1 reset,erie,C warm reset N=32,lossless,31795753,3.2416,4.9358,0,inf,inf,0.0,0.0,yes,12.4,5680
+1 reset,erie,C warm reset N=32,abs=8,17366054,1.7705,9.037,8,82.649,82.323,0.00931,0.0452,yes,13.6,5680
+2 P sweep,erie,C range P=1,lossless,31958923,3.2583,4.9106,0,inf,inf,0.0,0.0,yes,14.6,4720
+2 P sweep,erie,C range P=1,abs=8,17426233,1.7766,9.0058,8,82.706,81.302,0.00941,0.0466,yes,14.3,4720
+2 P sweep,erie,CCSDS P=1,lossless,38545794,3.9298,4.0714,0,inf,inf,0.0,0.0,yes,12.9,
+2 P sweep,erie,CCSDS P=1,abs=8,22067886,2.2499,7.1116,8,84.434,82.517,0.00802,0.0455,yes,9.9,
+2 P sweep,erie,C range P=5,lossless,31877824,3.25,4.9231,0,inf,inf,0.0,0.0,yes,11.2,6640
+2 P sweep,erie,C range P=5,abs=8,19496689,1.9877,8.0494,8,82.548,82.112,0.00971,0.045,yes,12.8,6640
+2 P sweep,erie,CCSDS P=5,lossless,38266509,3.9013,4.1012,0,inf,inf,0.0,0.0,yes,11.9,
+2 P sweep,erie,CCSDS P=5,abs=8,21794901,2.222,7.2006,8,84.711,82.519,0.00753,0.0461,yes,8.5,
+2 P sweep,erie,C range P=8,lossless,32122963,3.275,4.8855,0,inf,inf,0.0,0.0,yes,9.8,8080
+2 P sweep,erie,C range P=8,abs=8,22070751,2.2502,7.1106,8,82.548,82.317,0.00971,0.0468,yes,10.0,8080
+2 P sweep,erie,CCSDS P=8,lossless,38360067,3.9109,4.0912,0,inf,inf,0.0,0.0,yes,10.3,
+2 P sweep,erie,CCSDS P=8,abs=8,21881183,2.2308,7.1722,8,84.426,82.52,0.0077,0.046,yes,7.9,
+2 P sweep,erie,C range P=15,lossless,32653629,3.3291,4.8061,0,inf,inf,0.0,0.0,yes,7.5,11440
+2 P sweep,erie,C range P=15,abs=8,23186853,2.3639,6.7684,8,82.541,82.414,0.00971,0.0463,yes,7.7,11440
+2 P sweep,erie,CCSDS P=15,lossless,38667359,3.9422,4.0586,0,inf,inf,0.0,0.0,yes,8.4,
+2 P sweep,erie,CCSDS P=15,abs=8,22156585,2.2589,7.0831,8,83.806,82.518,0.00814,0.0446,yes,6.6,
+3 hybrid,erie,hybrid k>=2,lossless,33638382,3.4295,4.6654,0,inf,inf,0.0,0.0,yes,14.2,5680
+3 hybrid,erie,hybrid k>=2,abs=8,17788943,1.8136,8.8222,8,82.697,81.526,0.00952,0.0453,yes,14.8,5680
+3 hybrid,erie,hybrid k>=2,abs=32,11006144,1.1221,14.259,32,72.792,69.135,0.03049,0.1736,yes,16.5,5680
+3 hybrid,erie,hybrid k>=3,lossless,33400969,3.4053,4.6986,0,inf,inf,0.0,0.0,yes,14.4,5680
+3 hybrid,erie,hybrid k>=3,abs=8,17664809,1.801,8.8842,8,82.697,81.526,0.00952,0.0453,yes,14.4,5680
+3 hybrid,erie,hybrid k>=3,abs=32,10999632,1.1214,14.2675,32,72.792,69.135,0.03049,0.1736,yes,15.3,5680
+4 range2,erie,C range2,lossless,31818607,3.244,4.9322,0,inf,inf,0.0,0.0,yes,13.3,6394
+4 range2,erie,C range2,abs=8,17577443,1.7921,8.9283,8,82.697,81.526,0.00952,0.0453,yes,13.1,6394
+4 range2,erie,C range2,abs=32,10359483,1.0562,15.1491,32,72.792,69.135,0.03049,0.1736,yes,13.9,6394
+5 golomb rule,erie,A2 golomb ccsds-k,lossless,39330367,4.0098,3.9902,0,inf,inf,0.0,0.0,yes,20.9,4320
+5 golomb rule,erie,A2 golomb ccsds-k,abs=8,23059763,2.351,6.8057,8,82.697,81.526,0.00952,0.0453,yes,16.5,4320
+5 golomb rule,erie,A2 golomb ccsds-k,abs=32,15862762,1.6172,9.8934,32,72.792,69.135,0.03049,0.1736,yes,17.7,4320
+anchor,santarem,CCSDS P=3,lossless,71537993,7.2934,2.1938,0,inf,inf,0.0,0.0,yes,11.9,
+anchor,santarem,CCSDS P=3,abs=8,31974104,3.2598,4.9083,8,82.528,82.517,0.03796,0.0668,yes,7.9,
+anchor,santarem,CCSDS P=3,abs=32,16038462,1.6351,9.785,32,71.017,70.857,0.14316,0.2507,yes,8.9,
+anchor,santarem,C range P=3,lossless,75030147,7.6495,2.0917,0,inf,inf,0.0,0.0,yes,8.0,5680
+anchor,santarem,C range P=3,abs=8,34780764,3.546,4.5122,8,82.527,82.518,0.03796,0.0675,yes,11.5,5680
+anchor,santarem,C range P=3,abs=32,17999814,1.8351,8.7188,32,70.861,70.568,0.14543,0.2559,yes,14.4,5680
+1 reset,santarem,C cold reset N=1,lossless,76327537,7.7817,2.0561,0,inf,inf,0.0,0.0,yes,7.9,5680
+1 reset,santarem,C cold reset N=1,abs=8,36020003,3.6723,4.3569,8,82.527,82.511,0.03796,0.0677,yes,10.0,5680
+1 reset,santarem,C warm reset N=1,lossless,76052421,7.7537,2.0635,0,inf,inf,0.0,0.0,yes,7.0,5680
+1 reset,santarem,C warm reset N=1,abs=8,35750174,3.6448,4.3898,8,82.527,82.516,0.03796,0.0691,yes,10.8,5680
+1 reset,santarem,C cold reset N=8,lossless,75359558,7.683,2.0825,0,inf,inf,0.0,0.0,yes,8.0,5680
+1 reset,santarem,C cold reset N=8,abs=8,35100790,3.5786,4.471,8,82.528,82.514,0.03796,0.0675,yes,10.5,5680
+1 reset,santarem,C warm reset N=8,lossless,75159004,7.6626,2.0881,0,inf,inf,0.0,0.0,yes,8.1,5680
+1 reset,santarem,C warm reset N=8,abs=8,34902398,3.5584,4.4965,8,82.527,82.507,0.03796,0.0675,yes,10.8,5680
+1 reset,santarem,C cold reset N=32,lossless,75152007,7.6619,2.0883,0,inf,inf,0.0,0.0,yes,8.1,5680
+1 reset,santarem,C cold reset N=32,abs=8,34893288,3.5574,4.4976,8,82.527,82.513,0.03796,0.0675,yes,10.9,5680
+1 reset,santarem,C warm reset N=32,lossless,75061750,7.6527,2.0908,0,inf,inf,0.0,0.0,yes,7.7,5680
+1 reset,santarem,C warm reset N=32,abs=8,34810315,3.549,4.5083,8,82.527,82.518,0.03796,0.0675,yes,11.0,5680
+2 P sweep,santarem,C range P=1,lossless,76307573,7.7797,2.0566,0,inf,inf,0.0,0.0,yes,8.4,4720
+2 P sweep,santarem,C range P=1,abs=8,36044148,3.6748,4.354,8,82.528,82.516,0.03796,0.0667,yes,11.5,4720
+2 P sweep,santarem,CCSDS P=1,lossless,72620270,7.4038,2.1611,0,inf,inf,0.0,0.0,yes,12.4,
+2 P sweep,santarem,CCSDS P=1,abs=8,33012443,3.3657,4.7539,8,82.528,82.517,0.03796,0.0677,yes,7.9,
+2 P sweep,santarem,C range P=5,lossless,74692333,7.615,2.1011,0,inf,inf,0.0,0.0,yes,7.4,6640
+2 P sweep,santarem,C range P=5,abs=8,34449457,3.5122,4.5556,8,82.528,82.517,0.03796,0.0691,yes,10.3,6640
+2 P sweep,santarem,CCSDS P=5,lossless,71271630,7.2663,2.202,0,inf,inf,0.0,0.0,yes,10.1,
+2 P sweep,santarem,CCSDS P=5,abs=8,31715429,3.2334,4.9483,8,82.528,82.517,0.03796,0.0679,yes,7.7,
+2 P sweep,santarem,C range P=8,lossless,74565096,7.602,2.1047,0,inf,inf,0.0,0.0,yes,6.4,8080
+2 P sweep,santarem,C range P=8,abs=8,34325960,3.4996,4.572,8,82.527,82.514,0.03796,0.0676,yes,8.7,8080
+2 P sweep,santarem,CCSDS P=8,lossless,71172104,7.2561,2.205,0,inf,inf,0.0,0.0,yes,10.1,
+2 P sweep,santarem,CCSDS P=8,abs=8,31617237,3.2234,4.9637,8,82.528,82.516,0.03796,0.0683,yes,7.5,
+2 P sweep,santarem,C range P=15,lossless,74526806,7.5981,2.1058,0,inf,inf,0.0,0.0,yes,5.8,11440
+2 P sweep,santarem,C range P=15,abs=8,34289840,3.4959,4.5768,8,82.527,82.513,0.03796,0.0664,yes,7.2,11440
+2 P sweep,santarem,CCSDS P=15,lossless,71152949,7.2542,2.2056,0,inf,inf,0.0,0.0,yes,8.1,
+2 P sweep,santarem,CCSDS P=15,abs=8,31598031,3.2215,4.9667,8,82.528,82.517,0.03796,0.0671,yes,6.2,
+3 hybrid,santarem,hybrid k>=2,lossless,74916532,7.6379,2.0948,0,inf,inf,0.0,0.0,yes,8.8,5680
+3 hybrid,santarem,hybrid k>=2,abs=8,34992029,3.5675,4.4849,8,82.527,82.518,0.03796,0.0675,yes,11.8,5680
+3 hybrid,santarem,hybrid k>=2,abs=32,18293365,1.865,8.5789,32,70.861,70.568,0.14543,0.2559,yes,14.8,5680
+3 hybrid,santarem,hybrid k>=3,lossless,74916529,7.6379,2.0948,0,inf,inf,0.0,0.0,yes,9.2,5680
+3 hybrid,santarem,hybrid k>=3,abs=8,34834495,3.5514,4.5052,8,82.527,82.518,0.03796,0.0675,yes,11.8,5680
+3 hybrid,santarem,hybrid k>=3,abs=32,18293291,1.865,8.5789,32,70.861,70.568,0.14543,0.2559,yes,15.4,5680
+4 range2,santarem,C range2,lossless,74759992,7.6219,2.0992,0,inf,inf,0.0,0.0,yes,8.8,6394
+4 range2,santarem,C range2,abs=8,34738123,3.5416,4.5177,8,82.527,82.518,0.03796,0.0675,yes,12.5,6394
+4 range2,santarem,C range2,abs=32,18127208,1.8481,8.6575,32,70.861,70.568,0.14543,0.2559,yes,15.3,6394
+5 golomb rule,santarem,A2 golomb ccsds-k,lossless,74916528,7.6379,2.0948,0,inf,inf,0.0,0.0,yes,21.0,4320
+5 golomb rule,santarem,A2 golomb ccsds-k,abs=8,35283552,3.5972,4.4479,8,82.527,82.518,0.03796,0.0675,yes,18.6,4320
+5 golomb rule,santarem,A2 golomb ccsds-k,abs=32,19071689,1.9444,8.2288,32,70.861,70.568,0.14543,0.2559,yes,18.7,4320
+anchor,finnmark,CCSDS P=3,lossless,77986920,7.9509,2.0123,0,inf,inf,0.0,0.0,yes,11.5,
+anchor,finnmark,CCSDS P=3,abs=8,38101296,3.8845,4.1189,8,82.535,82.516,0.01517,0.0446,yes,7.9,
+anchor,finnmark,CCSDS P=3,abs=32,20862451,2.127,7.5225,32,70.932,70.848,0.05774,0.1645,yes,8.8,
+anchor,finnmark,C range P=3,lossless,81487407,8.3078,1.9259,0,inf,inf,0.0,0.0,yes,7.5,5680
+anchor,finnmark,C range P=3,abs=8,41300243,4.2106,3.7999,8,82.527,82.518,0.01518,0.0438,yes,10.2,5680
+anchor,finnmark,C range P=3,abs=32,23354461,2.381,6.7198,32,70.862,70.726,0.05814,0.1695,yes,12.8,5680
+1 reset,finnmark,C cold reset N=1,lossless,82912675,8.4531,1.8928,0,inf,inf,0.0,0.0,yes,7.2,5680
+1 reset,finnmark,C cold reset N=1,abs=8,42678024,4.3511,3.6772,8,82.528,82.51,0.01518,0.0441,yes,8.0,5680
+1 reset,finnmark,C warm reset N=1,lossless,82558653,8.417,1.9009,0,inf,inf,0.0,0.0,yes,6.7,5680
+1 reset,finnmark,C warm reset N=1,abs=8,42310880,4.3137,3.7091,8,82.528,82.512,0.01518,0.0446,yes,10.4,5680
+1 reset,finnmark,C cold reset N=8,lossless,81755844,8.3352,1.9196,0,inf,inf,0.0,0.0,yes,7.0,5680
+1 reset,finnmark,C cold reset N=8,abs=8,41560195,4.2371,3.7761,8,82.528,82.515,0.01518,0.0433,yes,10.1,5680
+1 reset,finnmark,C warm reset N=8,lossless,81622340,8.3215,1.9227,0,inf,inf,0.0,0.0,yes,7.6,5680
+1 reset,finnmark,C warm reset N=8,abs=8,41427782,4.2236,3.7882,8,82.527,82.514,0.01518,0.044,yes,9.5,5680
+1 reset,finnmark,C cold reset N=32,lossless,81570643,8.3163,1.9239,0,inf,inf,0.0,0.0,yes,7.5,5680
+1 reset,finnmark,C cold reset N=32,abs=8,41376109,4.2184,3.7929,8,82.527,82.513,0.01518,0.0436,yes,10.0,5680
+1 reset,finnmark,C warm reset N=32,lossless,81520372,8.3111,1.9251,0,inf,inf,0.0,0.0,yes,7.7,5680
+1 reset,finnmark,C warm reset N=32,abs=8,41330754,4.2137,3.7971,8,82.527,82.515,0.01518,0.0439,yes,10.4,5680
+2 P sweep,finnmark,C range P=1,lossless,83129732,8.4752,1.8879,0,inf,inf,0.0,0.0,yes,7.6,4720
+2 P sweep,finnmark,C range P=1,abs=8,43000063,4.3839,3.6497,8,82.526,82.513,0.01518,0.0448,yes,10.9,4720
+2 P sweep,finnmark,CCSDS P=1,lossless,79399849,8.095,1.9765,0,inf,inf,0.0,0.0,yes,11.6,
+2 P sweep,finnmark,CCSDS P=1,abs=8,39535419,4.0307,3.9695,8,82.538,82.516,0.01516,0.0437,yes,8.5,
+2 P sweep,finnmark,C range P=5,lossless,81242161,8.2828,1.9317,0,inf,inf,0.0,0.0,yes,7.1,6640
+2 P sweep,finnmark,C range P=5,abs=8,41022361,4.1823,3.8256,8,82.527,82.517,0.01518,0.0437,yes,9.3,6640
+2 P sweep,finnmark,CCSDS P=5,lossless,77732360,7.925,2.0189,0,inf,inf,0.0,0.0,yes,10.1,
+2 P sweep,finnmark,CCSDS P=5,abs=8,37849431,3.8588,4.1463,8,82.534,82.515,0.01517,0.0442,yes,7.5,
+2 P sweep,finnmark,C range P=8,lossless,81214644,8.28,1.9324,0,inf,inf,0.0,0.0,yes,6.2,8080
+2 P sweep,finnmark,C range P=8,abs=8,40972331,4.1772,3.8303,8,82.528,82.516,0.01518,0.0446,yes,8.6,8080
+2 P sweep,finnmark,CCSDS P=8,lossless,77724838,7.9242,2.0191,0,inf,inf,0.0,0.0,yes,9.9,
+2 P sweep,finnmark,CCSDS P=8,abs=8,37843459,3.8582,4.147,8,82.532,82.513,0.01517,0.0459,yes,7.5,
+2 P sweep,finnmark,C range P=15,lossless,81297729,8.2884,1.9304,0,inf,inf,0.0,0.0,yes,5.4,11440
+2 P sweep,finnmark,C range P=15,abs=8,41027242,4.1828,3.8252,8,82.527,82.512,0.01518,0.0445,yes,6.8,11440
+2 P sweep,finnmark,CCSDS P=15,lossless,77903593,7.9424,2.0145,0,inf,inf,0.0,0.0,yes,7.7,
+2 P sweep,finnmark,CCSDS P=15,abs=8,38022904,3.8765,4.1274,8,82.53,82.517,0.01517,0.0435,yes,6.0,
+3 hybrid,finnmark,hybrid k>=2,lossless,81465443,8.3055,1.9264,0,inf,inf,0.0,0.0,yes,8.8,5680
+3 hybrid,finnmark,hybrid k>=2,abs=8,41529044,4.234,3.779,8,82.527,82.518,0.01518,0.0438,yes,11.7,5680
+3 hybrid,finnmark,hybrid k>=2,abs=32,23500502,2.3959,6.678,32,70.862,70.726,0.05814,0.1695,yes,14.3,5680
+3 hybrid,finnmark,hybrid k>=3,lossless,81465381,8.3055,1.9264,0,inf,inf,0.0,0.0,yes,9.8,5680
+3 hybrid,finnmark,hybrid k>=3,abs=8,41488843,4.2299,3.7826,8,82.527,82.518,0.01518,0.0438,yes,11.5,5680
+3 hybrid,finnmark,hybrid k>=3,abs=32,23498757,2.3957,6.6785,32,70.862,70.726,0.05814,0.1695,yes,14.5,5680
+4 range2,finnmark,C range2,lossless,81181065,8.2766,1.9332,0,inf,inf,0.0,0.0,yes,8.8,6394
+4 range2,finnmark,C range2,abs=8,41227405,4.2032,3.8066,8,82.527,82.518,0.01518,0.0438,yes,10.6,6394
+4 range2,finnmark,C range2,abs=32,23395735,2.3852,6.7079,32,70.862,70.726,0.05814,0.1695,yes,14.5,6394
+5 golomb rule,finnmark,A2 golomb ccsds-k,lossless,81465439,8.3055,1.9264,0,inf,inf,0.0,0.0,yes,21.6,4320
+5 golomb rule,finnmark,A2 golomb ccsds-k,abs=8,41625040,4.2437,3.7703,8,82.527,82.518,0.01518,0.0438,yes,19.1,4320
+5 golomb rule,finnmark,A2 golomb ccsds-k,abs=32,24227104,2.47,6.4777,32,70.862,70.726,0.05814,0.1695,yes,27.6,4320

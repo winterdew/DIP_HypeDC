@@ -1,0 +1,6 @@
+codec,cube,setting,paced,ny,fps,seg,P,bytes,bps,ref_bytes,byte_exact,crc_blocks_ok,cycles_per_sample,compute_msps,mean_line_ms,max_line_ms,p99_line_ms,line_budget_ms,late_lines,input_late_lines,max_backlog,wall_s,sd_read_MBps,internal_free_before,internal_min_free,codec_state_bytes,prof_predict,prof_quant_weights,prof_entropy,producer_core,producer_work_cps,consumer_work_cps,effective_cps,effective_msps
+A3S50,doha,lossless,0,128,22,32,3,9488085,7.2247,9488085,yes,145/145,261.84,0.917,89.550,99.061,98.726,45.454,0,0,0,11.515,3.752,386383,266420,9416,,,,1,73.50,261.99,263.03,0.912
+A3S60,doha,lossless,0,128,22,32,3,9488085,7.2247,9488085,yes,145/145,246.78,0.973,84.397,92.945,92.919,45.454,0,0,0,10.855,3.752,386295,266420,9416,,,,1,88.27,246.92,247.96,0.968
+A3S70,doha,lossless,0,128,22,32,3,9488085,7.2247,9488085,yes,145/145,230.68,1.040,78.891,86.368,86.153,45.454,0,0,0,10.150,3.752,386295,266420,9416,,,,1,101.79,230.81,231.85,1.035
+A3S80,doha,lossless,0,128,22,32,3,9488085,7.2247,9488085,yes,145/145,214.89,1.117,73.494,80.155,80.005,45.454,0,0,0,9.458,3.757,386295,266420,9416,,,,1,115.91,215.02,216.06,1.111
+A3S90,doha,lossless,0,128,22,32,3,9488085,7.2247,9488085,yes,145/145,199.39,1.204,68.190,73.787,73.492,45.454,0,0,0,8.779,3.764,386295,266420,9416,,,,1,130.13,199.50,200.54,1.197

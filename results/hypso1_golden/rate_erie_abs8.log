@@ -1,0 +1,7 @@
+3-D integer datasets: [('products/dn', (956, 684, 120), dtype('uint16'))]
+using products/dn: shape (956, 684, 120) dtype uint16 min 381 max 36855
+cube X=684 Y=956 B=120, D=16 bits, abs_limit=8
+  frames    0-  43: 1.842 bits/sample -> 0.416 MB/s at 22 fps  (38 s)
+  frames  440- 483: 1.891 bits/sample -> 0.427 MB/s at 22 fps  (38 s)
+  frames  880- 923: 3.974 bits/sample -> 0.897 MB/s at 22 fps  (40 s)
+SUMMARY erie-l1a.nc abs=8: mean 2.569 bits/sample = 0.580 MB/s at 22 fps (USB 1.023 MB/s, 57% used); worst 2 s chunk 0.897 MB/s; output queue needed 0.00 MB

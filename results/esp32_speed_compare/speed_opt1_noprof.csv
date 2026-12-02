@@ -1,0 +1,6 @@
+codec,cube,setting,paced,ny,fps,seg,P,bytes,bps,ref_bytes,byte_exact,crc_blocks_ok,cycles_per_sample,compute_msps,mean_line_ms,max_line_ms,p99_line_ms,line_budget_ms,late_lines,input_late_lines,max_backlog,wall_s,sd_read_MBps,internal_free_before,internal_min_free,codec_state_bytes,prof_predict,prof_quant_weights,prof_entropy
+C,doha,lossless,0,128,22,32,3,9502039,7.2353,9502039,yes,145/145,580.92,0.413,198.674,201.714,200.964,45.454,0,0,0,25.477,3.756,386415,309180,6784,,,
+C2,doha,lossless,0,128,22,32,3,9470185,7.2111,9470185,yes,145/145,515.53,0.466,176.312,178.676,177.637,45.454,0,0,0,22.615,3.749,386327,309180,6784,,,
+C2,doha,abs8,0,128,22,32,3,4136207,3.1495,4136207,yes,64/64,440.80,0.544,150.754,152.924,152.095,45.454,0,0,0,19.343,3.751,386327,309180,6784,,,
+A2,doha,lossless,0,128,22,32,3,9488085,7.2247,9488085,yes,145/145,351.87,0.682,120.341,121.002,120.888,45.454,0,0,0,15.451,3.769,386327,309180,6784,,,
+A2,doha,abs8,0,128,22,32,3,4225499,3.2175,4225499,yes,65/65,354.79,0.676,121.339,122.773,122.151,45.454,0,0,0,15.578,3.769,386327,309180,6784,,,

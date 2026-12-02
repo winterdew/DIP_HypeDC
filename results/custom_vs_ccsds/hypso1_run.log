@@ -1,0 +1,171 @@
+erie             CCSDS            lossless    3.902 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+doha             CCSDS            lossless    7.591 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+palliserIslands  CCSDS            lossless    7.619 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+erie             CCSDS            abs=2       2.931 b/s  maxerr    2  PSNR   94.93  SAM 0.0022  yes
+doha             CCSDS            abs=2       5.267 b/s  maxerr    2  PSNR   93.32  SAM 0.0075  yes
+palliserIslands  CCSDS            abs=2       5.305 b/s  maxerr    2  PSNR   93.33  SAM 0.0078  yes
+erie             CCSDS            abs=4       2.587 b/s  maxerr    4  PSNR   90.30  SAM 0.0039  yes
+doha             CCSDS            abs=4       4.430 b/s  maxerr    4  PSNR   88.09  SAM 0.0137  yes
+palliserIslands  CCSDS            abs=4       4.469 b/s  maxerr    4  PSNR   88.11  SAM 0.0143  yes
+erie             CCSDS            abs=8       2.221 b/s  maxerr    8  PSNR   84.67  SAM 0.0075  yes
+doha             CCSDS            abs=8       3.542 b/s  maxerr    8  PSNR   82.53  SAM 0.0260  yes
+palliserIslands  CCSDS            abs=8       3.583 b/s  maxerr    8  PSNR   82.55  SAM 0.0272  yes
+erie             CCSDS            abs=16      1.853 b/s  maxerr   16  PSNR   78.69  SAM 0.0147  yes
+doha             CCSDS            abs=16      2.669 b/s  maxerr   16  PSNR   76.78  SAM 0.0504  yes
+palliserIslands  CCSDS            abs=16      2.721 b/s  maxerr   16  PSNR   76.79  SAM 0.0527  yes
+erie             CCSDS            abs=32      1.507 b/s  maxerr   32  PSNR   73.76  SAM 0.0281  yes
+doha             CCSDS            abs=32      1.881 b/s  maxerr   32  PSNR   71.09  SAM 0.0963  yes
+palliserIslands  CCSDS            abs=32      1.978 b/s  maxerr   32  PSNR   71.15  SAM 0.1009  yes
+erie             CCSDS            rel=16      2.602 b/s  maxerr    9  PSNR   86.08  SAM 0.0054  
+doha             CCSDS            rel=16      5.488 b/s  maxerr    9  PSNR   91.83  SAM 0.0079  
+palliserIslands  CCSDS            rel=16      5.995 b/s  maxerr    9  PSNR   95.67  SAM 0.0078  
+erie             CCSDS            rel=32      2.202 b/s  maxerr   18  PSNR   80.47  SAM 0.0104  
+doha             CCSDS            rel=32      4.567 b/s  maxerr   18  PSNR   85.79  SAM 0.0159  
+palliserIslands  CCSDS            rel=32      5.140 b/s  maxerr   19  PSNR   89.44  SAM 0.0158  
+erie             CCSDS            rel=64      1.827 b/s  maxerr   37  PSNR   74.16  SAM 0.0218  
+doha             CCSDS            rel=64      3.604 b/s  maxerr   37  PSNR   79.89  SAM 0.0320  
+palliserIslands  CCSDS            rel=64      4.151 b/s  maxerr   38  PSNR   83.45  SAM 0.0317  
+erie             CCSDS            rel=128     1.478 b/s  maxerr   75  PSNR   67.37  SAM 0.0503  
+erie             CCSDS-west-only  lossless    4.007 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+doha             CCSDS            rel=128     2.651 b/s  maxerr   73  PSNR   74.34  SAM 0.0640  
+palliserIslands  CCSDS            rel=128     3.162 b/s  maxerr   77  PSNR   77.30  SAM 0.0635  
+erie             CCSDS-west-only  abs=8       2.329 b/s  maxerr    8  PSNR   82.96  SAM 0.0084  yes
+doha             CCSDS-west-only  lossless    7.931 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+palliserIslands  CCSDS-west-only  lossless    7.819 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+erie             A golomb         lossless    4.156 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+doha             CCSDS-west-only  abs=8       3.884 b/s  maxerr    8  PSNR   82.53  SAM 0.0260  yes
+palliserIslands  CCSDS-west-only  abs=8       3.783 b/s  maxerr    8  PSNR   82.53  SAM 0.0272  yes
+erie             A golomb         abs=2       3.156 b/s  maxerr    2  PSNR   93.77  SAM 0.0024  yes
+doha             A golomb         lossless    8.256 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+palliserIslands  A golomb         lossless    8.128 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+erie             A golomb         abs=4       2.811 b/s  maxerr    4  PSNR   88.56  SAM 0.0044  yes
+doha             A golomb         abs=2       5.879 b/s  maxerr    2  PSNR   93.32  SAM 0.0075  yes
+erie             A golomb         abs=8       2.451 b/s  maxerr    8  PSNR   82.70  SAM 0.0095  yes
+palliserIslands  A golomb         abs=2       5.779 b/s  maxerr    2  PSNR   93.32  SAM 0.0079  yes
+doha             A golomb         abs=4       5.033 b/s  maxerr    4  PSNR   88.09  SAM 0.0137  yes
+erie             A golomb         abs=16      2.043 b/s  maxerr   16  PSNR   76.55  SAM 0.0184  yes
+palliserIslands  A golomb         abs=4       4.920 b/s  maxerr    4  PSNR   88.09  SAM 0.0143  yes
+erie             A golomb         abs=32      1.671 b/s  maxerr   32  PSNR   72.79  SAM 0.0305  yes
+doha             A golomb         abs=8       4.111 b/s  maxerr    8  PSNR   82.53  SAM 0.0260  yes
+palliserIslands  A golomb         abs=8       4.000 b/s  maxerr    8  PSNR   82.53  SAM 0.0272  yes
+erie             B golomb+noise   noise=2     2.850 b/s  maxerr    6  PSNR   87.38  SAM 0.0048  
+doha             A golomb         abs=16      3.166 b/s  maxerr   16  PSNR   76.75  SAM 0.0506  yes
+palliserIslands  A golomb         abs=16      3.075 b/s  maxerr   16  PSNR   76.75  SAM 0.0529  yes
+erie             B golomb+noise   noise=4     2.415 b/s  maxerr   12  PSNR   81.24  SAM 0.0099  
+doha             A golomb         abs=32      2.303 b/s  maxerr   32  PSNR   70.87  SAM 0.0997  yes
+palliserIslands  A golomb         abs=32      2.270 b/s  maxerr   32  PSNR   70.87  SAM 0.1042  yes
+erie             B golomb+noise   noise=8     2.002 b/s  maxerr   24  PSNR   75.09  SAM 0.0192  
+doha             B golomb+noise   noise=2     5.668 b/s  maxerr    6  PSNR   91.52  SAM 0.0089  
+palliserIslands  B golomb+noise   noise=2     5.897 b/s  maxerr    6  PSNR   93.31  SAM 0.0089  
+erie             B golomb+noise   noise=16    1.632 b/s  maxerr   48  PSNR   67.69  SAM 0.0392  
+doha             B golomb+noise   noise=4     4.593 b/s  maxerr   12  PSNR   85.17  SAM 0.0178  
+palliserIslands  B golomb+noise   noise=4     4.832 b/s  maxerr   12  PSNR   87.10  SAM 0.0178  
+erie             B golomb+noise   noise=32    1.308 b/s  maxerr   98  PSNR   61.90  SAM 0.0770  
+doha             B golomb+noise   noise=8     3.565 b/s  maxerr   24  PSNR   79.13  SAM 0.0357  
+palliserIslands  B golomb+noise   noise=8     3.779 b/s  maxerr   24  PSNR   81.03  SAM 0.0357  
+erie             C range          lossless    3.238 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+doha             B golomb+noise   noise=16    2.621 b/s  maxerr   48  PSNR   73.10  SAM 0.0714  
+palliserIslands  B golomb+noise   noise=16    2.803 b/s  maxerr   49  PSNR   75.00  SAM 0.0715  
+erie             C range          abs=2       2.390 b/s  maxerr    2  PSNR   93.77  SAM 0.0024  yes
+doha             B golomb+noise   noise=32    1.761 b/s  maxerr   96  PSNR   67.08  SAM 0.1428  
+palliserIslands  B golomb+noise   noise=32    1.938 b/s  maxerr   98  PSNR   68.98  SAM 0.1430  
+erie             C range          abs=4       2.073 b/s  maxerr    4  PSNR   88.56  SAM 0.0044  yes
+doha             C range          lossless    7.933 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+palliserIslands  C range          lossless    7.719 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+erie             C range          abs=8       1.781 b/s  maxerr    8  PSNR   82.70  SAM 0.0095  yes
+erie             C range          abs=16      1.375 b/s  maxerr   16  PSNR   76.55  SAM 0.0184  yes
+doha             C range          abs=2       5.596 b/s  maxerr    2  PSNR   93.32  SAM 0.0075  yes
+palliserIslands  C range          abs=2       5.417 b/s  maxerr    2  PSNR   93.32  SAM 0.0079  yes
+erie             C range          abs=32      1.042 b/s  maxerr   32  PSNR   72.79  SAM 0.0305  yes
+doha             C range          abs=4       4.746 b/s  maxerr    4  PSNR   88.09  SAM 0.0137  yes
+palliserIslands  C range          abs=4       4.578 b/s  maxerr    4  PSNR   88.09  SAM 0.0143  yes
+erie             B+C range+noise  noise=2     2.121 b/s  maxerr    6  PSNR   87.38  SAM 0.0048  
+doha             C range          abs=8       3.833 b/s  maxerr    8  PSNR   82.53  SAM 0.0260  yes
+palliserIslands  C range          abs=8       3.681 b/s  maxerr    8  PSNR   82.53  SAM 0.0272  yes
+erie             B+C range+noise  noise=4     1.719 b/s  maxerr   12  PSNR   81.24  SAM 0.0099  
+doha             C range          abs=16      2.917 b/s  maxerr   16  PSNR   76.75  SAM 0.0506  yes
+palliserIslands  C range          abs=16      2.797 b/s  maxerr   16  PSNR   76.75  SAM 0.0529  yes
+erie             B+C range+noise  noise=8     1.340 b/s  maxerr   24  PSNR   75.09  SAM 0.0192  
+erie             B+C range+noise  noise=16    0.994 b/s  maxerr   48  PSNR   67.69  SAM 0.0392  
+palliserIslands  C range          abs=32      2.023 b/s  maxerr   32  PSNR   70.87  SAM 0.1042  yes
+doha             C range          abs=32      2.086 b/s  maxerr   32  PSNR   70.87  SAM 0.0997  yes
+erie             B+C range+noise  noise=32    0.836 b/s  maxerr   98  PSNR   61.90  SAM 0.0770  
+doha             B+C range+noise  noise=2     5.400 b/s  maxerr    6  PSNR   91.52  SAM 0.0089  
+palliserIslands  B+C range+noise  noise=2     5.535 b/s  maxerr    6  PSNR   93.31  SAM 0.0089  
+santarem         CCSDS            lossless    7.293 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+doha             B+C range+noise  noise=4     4.367 b/s  maxerr   12  PSNR   85.17  SAM 0.0178  
+palliserIslands  B+C range+noise  noise=4     4.501 b/s  maxerr   12  PSNR   87.10  SAM 0.0178  
+santarem         CCSDS            abs=2       4.982 b/s  maxerr    2  PSNR   93.32  SAM 0.0110  yes
+doha             B+C range+noise  noise=8     3.367 b/s  maxerr   24  PSNR   79.13  SAM 0.0357  
+palliserIslands  B+C range+noise  noise=8     3.505 b/s  maxerr   24  PSNR   81.03  SAM 0.0357  
+doha             B+C range+noise  noise=16    2.411 b/s  maxerr   48  PSNR   73.10  SAM 0.0714  
+palliserIslands  B+C range+noise  noise=16    2.556 b/s  maxerr   49  PSNR   75.00  SAM 0.0715  
+santarem         CCSDS            abs=4       4.144 b/s  maxerr    4  PSNR   88.09  SAM 0.0200  yes
+doha             B+C range+noise  noise=32    1.623 b/s  maxerr   96  PSNR   67.08  SAM 0.1428  
+palliserIslands  B+C range+noise  noise=32    1.763 b/s  maxerr   98  PSNR   68.98  SAM 0.1430  
+santarem         CCSDS            abs=8       3.260 b/s  maxerr    8  PSNR   82.53  SAM 0.0380  yes
+finnmark         CCSDS            lossless    7.951 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+santarem         CCSDS            abs=16      2.375 b/s  maxerr   16  PSNR   76.78  SAM 0.0736  yes
+finnmark         CCSDS            abs=2       5.617 b/s  maxerr    2  PSNR   93.33  SAM 0.0044  yes
+santarem         CCSDS            abs=32      1.635 b/s  maxerr   32  PSNR   71.02  SAM 0.1432  yes
+finnmark         CCSDS            abs=4       4.779 b/s  maxerr    4  PSNR   88.10  SAM 0.0080  yes
+santarem         CCSDS            rel=16      5.882 b/s  maxerr    8  PSNR   97.78  SAM 0.0078  
+finnmark         CCSDS            abs=8       3.885 b/s  maxerr    8  PSNR   82.53  SAM 0.0152  yes
+santarem         CCSDS            rel=32      4.830 b/s  maxerr   18  PSNR   91.25  SAM 0.0159  
+finnmark         CCSDS            abs=16      2.982 b/s  maxerr   16  PSNR   76.77  SAM 0.0295  yes
+santarem         CCSDS            rel=64      3.847 b/s  maxerr   36  PSNR   85.22  SAM 0.0320  
+finnmark         CCSDS            abs=32      2.127 b/s  maxerr   32  PSNR   70.93  SAM 0.0577  yes
+santarem         CCSDS            rel=128     2.897 b/s  maxerr   70  PSNR   79.69  SAM 0.0640  
+finnmark         CCSDS            rel=16      5.236 b/s  maxerr    9  PSNR   90.41  SAM 0.0080  
+santarem         CCSDS-west-only  lossless    7.638 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+finnmark         CCSDS            rel=32      4.249 b/s  maxerr   18  PSNR   84.07  SAM 0.0159  
+santarem         CCSDS-west-only  abs=8       3.592 b/s  maxerr    8  PSNR   82.53  SAM 0.0380  yes
+santarem         A golomb         lossless    7.934 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+finnmark         CCSDS            rel=64      3.288 b/s  maxerr   36  PSNR   78.20  SAM 0.0319  
+santarem         A golomb         abs=2       5.619 b/s  maxerr    2  PSNR   93.32  SAM 0.0110  yes
+finnmark         CCSDS            rel=128     2.352 b/s  maxerr   73  PSNR   72.40  SAM 0.0639  
+santarem         A golomb         abs=4       4.746 b/s  maxerr    4  PSNR   88.09  SAM 0.0200  yes
+finnmark         CCSDS-west-only  lossless    8.305 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+santarem         A golomb         abs=8       3.813 b/s  maxerr    8  PSNR   82.53  SAM 0.0380  yes
+santarem         A golomb         abs=16      2.884 b/s  maxerr   16  PSNR   76.75  SAM 0.0738  yes
+finnmark         CCSDS-west-only  abs=8       4.242 b/s  maxerr    8  PSNR   82.53  SAM 0.0152  yes
+santarem         A golomb         abs=32      2.034 b/s  maxerr   32  PSNR   70.86  SAM 0.1454  yes
+finnmark         A golomb         lossless    8.636 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+santarem         B golomb+noise   noise=2     5.678 b/s  maxerr    5  PSNR   93.90  SAM 0.0112  
+finnmark         A golomb         abs=2       6.276 b/s  maxerr    2  PSNR   93.32  SAM 0.0044  yes
+santarem         B golomb+noise   noise=4     4.594 b/s  maxerr   12  PSNR   87.49  SAM 0.0225  
+finnmark         A golomb         abs=4       5.433 b/s  maxerr    4  PSNR   88.09  SAM 0.0080  yes
+santarem         B golomb+noise   noise=8     3.566 b/s  maxerr   23  PSNR   81.44  SAM 0.0451  
+finnmark         A golomb         abs=8       4.503 b/s  maxerr    8  PSNR   82.53  SAM 0.0152  yes
+santarem         B golomb+noise   noise=16    2.628 b/s  maxerr   48  PSNR   75.42  SAM 0.0903  
+finnmark         A golomb         abs=16      3.540 b/s  maxerr   16  PSNR   76.75  SAM 0.0295  yes
+santarem         B golomb+noise   noise=32    1.768 b/s  maxerr   92  PSNR   69.39  SAM 0.1806  
+finnmark         A golomb         abs=32      2.617 b/s  maxerr   32  PSNR   70.86  SAM 0.0581  yes
+finnmark         B golomb+noise   noise=2     5.719 b/s  maxerr    6  PSNR   90.21  SAM 0.0070  
+santarem         C range          lossless    7.649 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+finnmark         B golomb+noise   noise=4     4.661 b/s  maxerr   12  PSNR   83.84  SAM 0.0141  
+santarem         C range          abs=2       5.309 b/s  maxerr    2  PSNR   93.32  SAM 0.0110  yes
+finnmark         B golomb+noise   noise=8     3.625 b/s  maxerr   24  PSNR   77.79  SAM 0.0283  
+santarem         C range          abs=4       4.457 b/s  maxerr    4  PSNR   88.09  SAM 0.0200  yes
+finnmark         B golomb+noise   noise=16    2.671 b/s  maxerr   48  PSNR   71.77  SAM 0.0566  
+finnmark         B golomb+noise   noise=32    1.817 b/s  maxerr   96  PSNR   65.75  SAM 0.1131  
+santarem         C range          abs=8       3.546 b/s  maxerr    8  PSNR   82.53  SAM 0.0380  yes
+santarem         C range          abs=16      2.634 b/s  maxerr   16  PSNR   76.75  SAM 0.0738  yes
+finnmark         C range          lossless    8.308 b/s  maxerr    0  PSNR     inf  SAM 0.0000  yes
+santarem         C range          abs=32      1.835 b/s  maxerr   32  PSNR   70.86  SAM 0.1454  yes
+finnmark         C range          abs=2       5.979 b/s  maxerr    2  PSNR   93.32  SAM 0.0044  yes
+santarem         B+C range+noise  noise=2     5.399 b/s  maxerr    5  PSNR   93.90  SAM 0.0112  
+finnmark         C range          abs=4       5.128 b/s  maxerr    4  PSNR   88.09  SAM 0.0080  yes
+santarem         B+C range+noise  noise=4     4.367 b/s  maxerr   12  PSNR   87.49  SAM 0.0225  
+finnmark         C range          abs=8       4.211 b/s  maxerr    8  PSNR   82.53  SAM 0.0152  yes
+santarem         B+C range+noise  noise=8     3.367 b/s  maxerr   23  PSNR   81.44  SAM 0.0451  
+finnmark         C range          abs=16      3.271 b/s  maxerr   16  PSNR   76.75  SAM 0.0295  yes
+santarem         B+C range+noise  noise=16    2.414 b/s  maxerr   48  PSNR   75.42  SAM 0.0903  
+finnmark         C range          abs=32      2.381 b/s  maxerr   32  PSNR   70.86  SAM 0.0581  yes
+santarem         B+C range+noise  noise=32    1.632 b/s  maxerr   92  PSNR   69.39  SAM 0.1806  
+finnmark         B+C range+noise  noise=2     5.428 b/s  maxerr    6  PSNR   90.21  SAM 0.0070  
+finnmark         B+C range+noise  noise=4     4.415 b/s  maxerr   12  PSNR   83.84  SAM 0.0141  
+finnmark         B+C range+noise  noise=8     3.418 b/s  maxerr   24  PSNR   77.79  SAM 0.0283  
+finnmark         B+C range+noise  noise=16    2.467 b/s  maxerr   48  PSNR   71.77  SAM 0.0566  
+finnmark         B+C range+noise  noise=32    1.681 b/s  maxerr   96  PSNR   65.75  SAM 0.1131  
+wrote 170 rows to results/custom_vs_ccsds/hypso1.csv

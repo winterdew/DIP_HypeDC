@@ -1,0 +1,107 @@
+PASS  default                                    2145 B
+PASS  P=0                                        2368 B
+PASS  P=15                                       5230 B
+PASS  reduced                                    2013 B
+PASS  column                                     2252 B
+PASS  reduced+column                             2022 B
+PASS  BSQ                                        2145 B
+PASS  BIL M=1                                    2145 B
+PASS  BI M=4                                     2145 B
+PASS  out_word=3                                 2145 B
+PASS  out_word=8                                 2152 B
+PASS  omega=4                                    2158 B
+PASS  omega=19                                   2144 B
+PASS  R=64                                       2145 B
+PASS  R=minimum wrap                             3188 B
+PASS  nu -6..9                                   2984 B
+PASS  nu 2..2                                    1717 B
+PASS  t_inc 2^4                                  1768 B
+PASS  t_inc 2^11                                 2346 B
+PASS  gamma0=8, gamma*=11                        2584 B
+PASS  gamma*=4                                   2122 B
+PASS  K=0                                        2172 B
+PASS  u_max=8                                    3651 B
+PASS  u_max=32                                   2144 B
+PASS  user_data=77                               2145 B
+PASS  D=16                                       3168 B
+PASS  D=2                                        415 B
+PASS  signed 12-bit                              2145 B
+PASS  signed 16-bit                              3168 B
+PASS  NX=1                                       176 B
+PASS  NY=1                                       176 B
+PASS  NZ=1                                       113 B
+PASS  NX=2                                       161 B
+PASS  abs=1                                      1755 B
+PASS  abs=4                                      1355 B
+PASS  abs=31                                     730 B
+PASS  rel=16                                     1225 B
+PASS  rel=256                                    497 B
+PASS  abs=4 + rel=64                             1357 B
+PASS  abs=4 BSQ                                  1354 B
+PASS  abs=4 M=3                                  1355 B
+PASS  abs=4 reduced column                       1239 B
+PASS  abs=3 NX=1                                 127 B
+PASS  abs=8 signed 16-bit                        2136 B
+PASS  abs=8 D=16 out_word=5                      2140 B
+PASS  random #0 (5, 10, 3) D=12                  164 B
+PASS  random #1 (1, 1, 1) D=16                   25 B
+PASS  random #2 (4, 3, 10) D=5                   56 B
+PASS  random #3 (12, 2, 15) D=16                 756 B
+PASS  random #4 (13, 9, 12) D=16                 3156 B
+PASS  random #5 (20, 6, 15) D=16                 2296 B
+PASS  random #6 (3, 3, 6) D=13                   70 B
+PASS  random #7 (7, 10, 14) D=4                  300 B
+PASS  random #8 (10, 2, 3) D=13                  115 B
+PASS  random #9 (14, 10, 7) D=14                 1614 B
+PASS  random #10 (18, 6, 18) D=14                1956 B
+PASS  random #11 (20, 12, 16) D=8                2098 B
+PASS  random #12 (4, 8, 9) D=4                   124 B
+PASS  random #13 (18, 5, 18) D=12                2512 B
+PASS  random #14 (15, 2, 9) D=9                  308 B
+PASS  random #15 (10, 1, 11) D=8                 248 B
+PASS  random #16 (10, 6, 16) D=14                1500 B
+PASS  random #17 (18, 12, 7) D=8                 651 B
+PASS  random #18 (14, 10, 1) D=4                 102 B
+PASS  random #19 (15, 11, 8) D=8                 1285 B
+PASS  random #20 (12, 3, 15) D=16                714 B
+PASS  random #21 (2, 9, 3) D=13                  80 B
+PASS  random #22 (18, 7, 4) D=13                 635 B
+PASS  random #23 (15, 3, 18) D=12                456 B
+PASS  random #24 (10, 7, 17) D=12                1197 B
+PASS  random #25 (17, 4, 15) D=16                1356 B
+PASS  random #26 (10, 11, 1) D=15                204 B
+PASS  random #27 (4, 12, 19) D=15                732 B
+PASS  random #28 (17, 11, 12) D=14               3336 B
+PASS  random #29 (20, 12, 8) D=4                 1152 B
+PASS  random #30 (15, 6, 10) D=14                1568 B
+PASS  random #31 (20, 8, 11) D=12                707 B
+PASS  random #32 (16, 10, 4) D=8                 160 B
+PASS  random #33 (10, 1, 2) D=16                 56 B
+PASS  random #34 (9, 11, 8) D=8                  668 B
+PASS  random #35 (7, 7, 2) D=4                   85 B
+PASS  random #36 (13, 1, 9) D=12                 208 B
+PASS  random #37 (19, 12, 17) D=16               1872 B
+PASS  random #38 (17, 9, 1) D=16                 318 B
+PASS  random #39 (9, 4, 19) D=12                 910 B
+PASS  random #40 (9, 12, 4) D=9                  440 B
+PASS  random #41 (14, 8, 12) D=16                1505 B
+PASS  random #42 (1, 4, 10) D=5                  45 B
+PASS  random #43 (19, 1, 12) D=15                360 B
+PASS  random #44 (1, 3, 9) D=12                  56 B
+PASS  random #45 (5, 4, 1) D=4                   35 B
+PASS  random #46 (6, 8, 2) D=8                   52 B
+PASS  random #47 (18, 5, 16) D=16                1635 B
+PASS  random #48 (14, 9, 20) D=5                 1160 B
+PASS  random #49 (19, 12, 15) D=16               3546 B
+PASS  random #50 (7, 9, 19) D=12                 1197 B
+PASS  random #51 (2, 6, 3) D=4                   36 B
+PASS  random #52 (17, 6, 4) D=13                 528 B
+PASS  random #53 (7, 7, 9) D=16                  1286 B
+PASS  random #54 (5, 3, 3) D=16                  149 B
+PASS  random #55 (5, 7, 18) D=5                  432 B
+PASS  random #56 (9, 10, 12) D=15                1018 B
+PASS  random #57 (12, 5, 11) D=15                366 B
+PASS  random #58 (11, 11, 8) D=14                1222 B
+PASS  random #59 (13, 11, 17) D=13               2331 B
+
+105/105 cases byte-identical and round-trip exact (Python 1.0 s, C incl. process start 1.0 s)

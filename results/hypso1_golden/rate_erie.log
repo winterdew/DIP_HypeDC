@@ -1,0 +1,25 @@
+3-D integer datasets: [('products/dn', (956, 684, 120), dtype('uint16'))]
+using products/dn: shape (956, 684, 120) dtype uint16 min 381 max 36855
+cube X=684 Y=956 B=120, D=16 bits, abs_limit=None
+  frames    0-  43: 3.042 bits/sample -> 0.687 MB/s at 22 fps  (21 s)
+  frames   44-  87: 3.102 bits/sample -> 0.700 MB/s at 22 fps  (21 s)
+  frames   88- 131: 3.002 bits/sample -> 0.678 MB/s at 22 fps  (22 s)
+  frames  132- 175: 2.953 bits/sample -> 0.666 MB/s at 22 fps  (22 s)
+  frames  176- 219: 2.944 bits/sample -> 0.664 MB/s at 22 fps  (21 s)
+  frames  220- 263: 2.995 bits/sample -> 0.676 MB/s at 22 fps  (21 s)
+  frames  264- 307: 3.003 bits/sample -> 0.678 MB/s at 22 fps  (21 s)
+  frames  308- 351: 3.085 bits/sample -> 0.696 MB/s at 22 fps  (21 s)
+  frames  352- 395: 3.458 bits/sample -> 0.781 MB/s at 22 fps  (21 s)
+  frames  396- 439: 2.989 bits/sample -> 0.675 MB/s at 22 fps  (22 s)
+  frames  440- 483: 3.181 bits/sample -> 0.718 MB/s at 22 fps  (22 s)
+  frames  484- 527: 3.384 bits/sample -> 0.764 MB/s at 22 fps  (23 s)
+  frames  528- 571: 3.626 bits/sample -> 0.818 MB/s at 22 fps  (25 s)
+  frames  572- 615: 3.224 bits/sample -> 0.728 MB/s at 22 fps  (24 s)
+  frames  616- 659: 3.268 bits/sample -> 0.738 MB/s at 22 fps  (24 s)
+  frames  660- 703: 3.441 bits/sample -> 0.777 MB/s at 22 fps  (24 s)
+  frames  704- 747: 3.539 bits/sample -> 0.799 MB/s at 22 fps  (26 s)
+  frames  748- 791: 3.749 bits/sample -> 0.846 MB/s at 22 fps  (28 s)
+  frames  792- 835: 5.331 bits/sample -> 1.203 MB/s at 22 fps  OVER USB  (31 s)
+  frames  836- 879: 8.048 bits/sample -> 1.817 MB/s at 22 fps  OVER USB  (31 s)
+  frames  880- 923: 8.036 bits/sample -> 1.814 MB/s at 22 fps  OVER USB  (31 s)
+SUMMARY erie-l1a.nc abs=None: mean 3.781 bits/sample = 0.853 MB/s at 22 fps (USB 1.023 MB/s, 83% used); worst 2 s chunk 1.817 MB/s; output queue needed 3.53 MB

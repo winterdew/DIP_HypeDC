@@ -1,0 +1,231 @@
+erie             CCSDS P=3              lossless    3.902 b/s  maxerr   0 yes
+doha             CCSDS P=3              lossless    7.591 b/s  maxerr   0 yes
+santarem         CCSDS P=3              lossless    7.293 b/s  maxerr   0 yes
+finnmark         CCSDS P=3              lossless    7.951 b/s  maxerr   0 yes
+palliserIslands  CCSDS P=3              lossless    7.619 b/s  maxerr   0 yes
+erie             CCSDS P=3              abs=8       2.221 b/s  maxerr   8 yes
+santarem         CCSDS P=3              abs=8       3.260 b/s  maxerr   8 yes
+doha             CCSDS P=3              abs=8       3.542 b/s  maxerr   8 yes
+finnmark         CCSDS P=3              abs=8       3.885 b/s  maxerr   8 yes
+palliserIslands  CCSDS P=3              abs=8       3.583 b/s  maxerr   8 yes
+erie             CCSDS P=3              abs=32      1.507 b/s  maxerr  32 yes
+santarem         CCSDS P=3              abs=32      1.635 b/s  maxerr  32 yes
+doha             CCSDS P=3              abs=32      1.881 b/s  maxerr  32 yes
+palliserIslands  CCSDS P=3              abs=32      1.978 b/s  maxerr  32 yes
+finnmark         CCSDS P=3              abs=32      2.127 b/s  maxerr  32 yes
+erie             C range P=3            lossless    3.238 b/s  maxerr   0 yes
+santarem         C range P=3            lossless    7.649 b/s  maxerr   0 yes
+doha             C range P=3            lossless    7.933 b/s  maxerr   0 yes
+palliserIslands  C range P=3            lossless    7.719 b/s  maxerr   0 yes
+erie             C range P=3            abs=8       1.781 b/s  maxerr   8 yes
+finnmark         C range P=3            lossless    8.308 b/s  maxerr   0 yes
+erie             C range P=3            abs=32      1.042 b/s  maxerr  32 yes
+santarem         C range P=3            abs=8       3.546 b/s  maxerr   8 yes
+doha             C range P=3            abs=8       3.833 b/s  maxerr   8 yes
+palliserIslands  C range P=3            abs=8       3.681 b/s  maxerr   8 yes
+finnmark         C range P=3            abs=8       4.211 b/s  maxerr   8 yes
+santarem         C range P=3            abs=32      1.835 b/s  maxerr  32 yes
+erie             C cold reset N=1       lossless    3.328 b/s  maxerr   0 yes
+doha             C range P=3            abs=32      2.086 b/s  maxerr  32 yes
+palliserIslands  C range P=3            abs=32      2.023 b/s  maxerr  32 yes
+finnmark         C range P=3            abs=32      2.381 b/s  maxerr  32 yes
+erie             C cold reset N=1       abs=8       1.861 b/s  maxerr   8 yes
+santarem         C cold reset N=1       lossless    7.782 b/s  maxerr   0 yes
+doha             C cold reset N=1       lossless    8.055 b/s  maxerr   0 yes
+palliserIslands  C cold reset N=1       lossless    7.972 b/s  maxerr   0 yes
+finnmark         C cold reset N=1       lossless    8.453 b/s  maxerr   0 yes
+erie             C warm reset N=1       lossless    3.340 b/s  maxerr   0 yes
+santarem         C cold reset N=1       abs=8       3.672 b/s  maxerr   8 yes
+doha             C cold reset N=1       abs=8       3.950 b/s  maxerr   8 yes
+palliserIslands  C cold reset N=1       abs=8       3.928 b/s  maxerr   8 yes
+erie             C warm reset N=1       abs=8       1.861 b/s  maxerr   8 yes
+finnmark         C cold reset N=1       abs=8       4.351 b/s  maxerr   8 yes
+santarem         C warm reset N=1       lossless    7.754 b/s  maxerr   0 yes
+erie             C cold reset N=8       lossless    3.264 b/s  maxerr   0 yes
+doha             C warm reset N=1       lossless    8.040 b/s  maxerr   0 yes
+palliserIslands  C warm reset N=1       lossless    7.824 b/s  maxerr   0 yes
+finnmark         C warm reset N=1       lossless    8.417 b/s  maxerr   0 yes
+erie             C cold reset N=8       abs=8       1.835 b/s  maxerr   8 yes
+santarem         C warm reset N=1       abs=8       3.645 b/s  maxerr   8 yes
+doha             C warm reset N=1       abs=8       3.935 b/s  maxerr   8 yes
+palliserIslands  C warm reset N=1       abs=8       3.780 b/s  maxerr   8 yes
+finnmark         C warm reset N=1       abs=8       4.314 b/s  maxerr   8 yes
+erie             C warm reset N=8       lossless    3.251 b/s  maxerr   0 yes
+santarem         C cold reset N=8       lossless    7.683 b/s  maxerr   0 yes
+doha             C cold reset N=8       lossless    7.964 b/s  maxerr   0 yes
+erie             C warm reset N=8       abs=8       1.778 b/s  maxerr   8 yes
+palliserIslands  C cold reset N=8       lossless    7.773 b/s  maxerr   0 yes
+finnmark         C cold reset N=8       lossless    8.335 b/s  maxerr   0 yes
+santarem         C cold reset N=8       abs=8       3.579 b/s  maxerr   8 yes
+erie             C cold reset N=32      lossless    3.248 b/s  maxerr   0 yes
+doha             C cold reset N=8       abs=8       3.862 b/s  maxerr   8 yes
+palliserIslands  C cold reset N=8       abs=8       3.733 b/s  maxerr   8 yes
+finnmark         C cold reset N=8       abs=8       4.237 b/s  maxerr   8 yes
+erie             C cold reset N=32      abs=8       1.823 b/s  maxerr   8 yes
+santarem         C warm reset N=8       lossless    7.663 b/s  maxerr   0 yes
+doha             C warm reset N=8       lossless    7.947 b/s  maxerr   0 yes
+palliserIslands  C warm reset N=8       lossless    7.733 b/s  maxerr   0 yes
+finnmark         C warm reset N=8       lossless    8.322 b/s  maxerr   0 yes
+erie             C warm reset N=32      lossless    3.242 b/s  maxerr   0 yes
+santarem         C warm reset N=8       abs=8       3.558 b/s  maxerr   8 yes
+doha             C warm reset N=8       abs=8       3.846 b/s  maxerr   8 yes
+palliserIslands  C warm reset N=8       abs=8       3.694 b/s  maxerr   8 yes
+erie             C warm reset N=32      abs=8       1.770 b/s  maxerr   8 yes
+finnmark         C warm reset N=8       abs=8       4.224 b/s  maxerr   8 yes
+santarem         C cold reset N=32      lossless    7.662 b/s  maxerr   0 yes
+erie             C range P=1            lossless    3.258 b/s  maxerr   0 yes
+doha             C cold reset N=32      lossless    7.945 b/s  maxerr   0 yes
+palliserIslands  C cold reset N=32      lossless    7.737 b/s  maxerr   0 yes
+finnmark         C cold reset N=32      lossless    8.316 b/s  maxerr   0 yes
+santarem         C cold reset N=32      abs=8       3.557 b/s  maxerr   8 yes
+erie             C range P=1            abs=8       1.777 b/s  maxerr   8 yes
+doha             C cold reset N=32      abs=8       3.844 b/s  maxerr   8 yes
+palliserIslands  C cold reset N=32      abs=8       3.698 b/s  maxerr   8 yes
+finnmark         C cold reset N=32      abs=8       4.218 b/s  maxerr   8 yes
+erie             CCSDS P=1              lossless    3.930 b/s  maxerr   0 yes
+santarem         C warm reset N=32      lossless    7.653 b/s  maxerr   0 yes
+doha             C warm reset N=32      lossless    7.936 b/s  maxerr   0 yes
+palliserIslands  C warm reset N=32      lossless    7.723 b/s  maxerr   0 yes
+erie             CCSDS P=1              abs=8       2.250 b/s  maxerr   8 yes
+santarem         C warm reset N=32      abs=8       3.549 b/s  maxerr   8 yes
+finnmark         C warm reset N=32      lossless    8.311 b/s  maxerr   0 yes
+doha             C warm reset N=32      abs=8       3.836 b/s  maxerr   8 yes
+palliserIslands  C warm reset N=32      abs=8       3.684 b/s  maxerr   8 yes
+erie             C range P=5            lossless    3.250 b/s  maxerr   0 yes
+finnmark         C warm reset N=32      abs=8       4.214 b/s  maxerr   8 yes
+santarem         C range P=1            lossless    7.780 b/s  maxerr   0 yes
+erie             C range P=5            abs=8       1.988 b/s  maxerr   8 yes
+doha             C range P=1            lossless    8.068 b/s  maxerr   0 yes
+palliserIslands  C range P=1            lossless    7.860 b/s  maxerr   0 yes
+santarem         C range P=1            abs=8       3.675 b/s  maxerr   8 yes
+finnmark         C range P=1            lossless    8.475 b/s  maxerr   0 yes
+erie             CCSDS P=5              lossless    3.901 b/s  maxerr   0 yes
+doha             C range P=1            abs=8       3.966 b/s  maxerr   8 yes
+palliserIslands  C range P=1            abs=8       3.832 b/s  maxerr   8 yes
+santarem         CCSDS P=1              lossless    7.404 b/s  maxerr   0 yes
+finnmark         C range P=1            abs=8       4.384 b/s  maxerr   8 yes
+doha             CCSDS P=1              lossless    7.724 b/s  maxerr   0 yes
+erie             CCSDS P=5              abs=8       2.222 b/s  maxerr   8 yes
+palliserIslands  CCSDS P=1              lossless    7.703 b/s  maxerr   0 yes
+santarem         CCSDS P=1              abs=8       3.366 b/s  maxerr   8 yes
+finnmark         CCSDS P=1              lossless    8.095 b/s  maxerr   0 yes
+erie             C range P=8            lossless    3.275 b/s  maxerr   0 yes
+doha             CCSDS P=1              abs=8       3.674 b/s  maxerr   8 yes
+palliserIslands  CCSDS P=1              abs=8       3.664 b/s  maxerr   8 yes
+finnmark         CCSDS P=1              abs=8       4.031 b/s  maxerr   8 yes
+santarem         C range P=5            lossless    7.615 b/s  maxerr   0 yes
+erie             C range P=8            abs=8       2.250 b/s  maxerr   8 yes
+doha             C range P=5            lossless    7.899 b/s  maxerr   0 yes
+palliserIslands  C range P=5            lossless    7.715 b/s  maxerr   0 yes
+santarem         C range P=5            abs=8       3.512 b/s  maxerr   8 yes
+finnmark         C range P=5            lossless    8.283 b/s  maxerr   0 yes
+erie             CCSDS P=8              lossless    3.911 b/s  maxerr   0 yes
+doha             C range P=5            abs=8       3.798 b/s  maxerr   8 yes
+palliserIslands  C range P=5            abs=8       3.674 b/s  maxerr   8 yes
+santarem         CCSDS P=5              lossless    7.266 b/s  maxerr   0 yes
+finnmark         C range P=5            abs=8       4.182 b/s  maxerr   8 yes
+erie             CCSDS P=8              abs=8       2.231 b/s  maxerr   8 yes
+doha             CCSDS P=5              lossless    7.563 b/s  maxerr   0 yes
+palliserIslands  CCSDS P=5              lossless    7.652 b/s  maxerr   0 yes
+santarem         CCSDS P=5              abs=8       3.233 b/s  maxerr   8 yes
+finnmark         CCSDS P=5              lossless    7.925 b/s  maxerr   0 yes
+erie             C range P=15           lossless    3.329 b/s  maxerr   0 yes
+doha             CCSDS P=5              abs=8       3.514 b/s  maxerr   8 yes
+palliserIslands  CCSDS P=5              abs=8       3.614 b/s  maxerr   8 yes
+finnmark         CCSDS P=5              abs=8       3.859 b/s  maxerr   8 yes
+santarem         C range P=8            lossless    7.602 b/s  maxerr   0 yes
+erie             C range P=15           abs=8       2.364 b/s  maxerr   8 yes
+doha             C range P=8            lossless    7.886 b/s  maxerr   0 yes
+palliserIslands  C range P=8            lossless    7.725 b/s  maxerr   0 yes
+santarem         C range P=8            abs=8       3.500 b/s  maxerr   8 yes
+finnmark         C range P=8            lossless    8.280 b/s  maxerr   0 yes
+erie             CCSDS P=15             lossless    3.942 b/s  maxerr   0 yes
+doha             C range P=8            abs=8       3.785 b/s  maxerr   8 yes
+palliserIslands  C range P=8            abs=8       3.681 b/s  maxerr   8 yes
+santarem         CCSDS P=8              lossless    7.256 b/s  maxerr   0 yes
+finnmark         C range P=8            abs=8       4.177 b/s  maxerr   8 yes
+erie             CCSDS P=15             abs=8       2.259 b/s  maxerr   8 yes
+doha             CCSDS P=8              lossless    7.558 b/s  maxerr   0 yes
+palliserIslands  CCSDS P=8              lossless    7.711 b/s  maxerr   0 yes
+santarem         CCSDS P=8              abs=8       3.223 b/s  maxerr   8 yes
+erie             hybrid k>=2            lossless    3.429 b/s  maxerr   0 yes
+finnmark         CCSDS P=8              lossless    7.924 b/s  maxerr   0 yes
+doha             CCSDS P=8              abs=8       3.510 b/s  maxerr   8 yes
+palliserIslands  CCSDS P=8              abs=8       3.674 b/s  maxerr   8 yes
+erie             hybrid k>=2            abs=8       1.814 b/s  maxerr   8 yes
+finnmark         CCSDS P=8              abs=8       3.858 b/s  maxerr   8 yes
+santarem         C range P=15           lossless    7.598 b/s  maxerr   0 yes
+erie             hybrid k>=2            abs=32      1.122 b/s  maxerr  32 yes
+doha             C range P=15           lossless    7.884 b/s  maxerr   0 yes
+erie             hybrid k>=3            lossless    3.405 b/s  maxerr   0 yes
+palliserIslands  C range P=15           lossless    7.768 b/s  maxerr   0 yes
+santarem         C range P=15           abs=8       3.496 b/s  maxerr   8 yes
+finnmark         C range P=15           lossless    8.288 b/s  maxerr   0 yes
+erie             hybrid k>=3            abs=8       1.801 b/s  maxerr   8 yes
+doha             C range P=15           abs=8       3.783 b/s  maxerr   8 yes
+palliserIslands  C range P=15           abs=8       3.715 b/s  maxerr   8 yes
+erie             hybrid k>=3            abs=32      1.121 b/s  maxerr  32 yes
+santarem         CCSDS P=15             lossless    7.254 b/s  maxerr   0 yes
+finnmark         C range P=15           abs=8       4.183 b/s  maxerr   8 yes
+erie             C range2               lossless    3.244 b/s  maxerr   0 yes
+doha             CCSDS P=15             lossless    7.572 b/s  maxerr   0 yes
+palliserIslands  CCSDS P=15             lossless    7.858 b/s  maxerr   0 yes
+santarem         CCSDS P=15             abs=8       3.221 b/s  maxerr   8 yes
+finnmark         CCSDS P=15             lossless    7.942 b/s  maxerr   0 yes
+erie             C range2               abs=8       1.792 b/s  maxerr   8 yes
+doha             CCSDS P=15             abs=8       3.524 b/s  maxerr   8 yes
+palliserIslands  CCSDS P=15             abs=8       3.821 b/s  maxerr   8 yes
+erie             C range2               abs=32      1.056 b/s  maxerr  32 yes
+santarem         hybrid k>=2            lossless    7.638 b/s  maxerr   0 yes
+finnmark         CCSDS P=15             abs=8       3.877 b/s  maxerr   8 yes
+erie             A2 golomb ccsds-k      lossless    4.010 b/s  maxerr   0 yes
+santarem         hybrid k>=2            abs=8       3.567 b/s  maxerr   8 yes
+doha             hybrid k>=2            lossless    7.931 b/s  maxerr   0 yes
+palliserIslands  hybrid k>=2            lossless    7.820 b/s  maxerr   0 yes
+erie             A2 golomb ccsds-k      abs=8       2.351 b/s  maxerr   8 yes
+finnmark         hybrid k>=2            lossless    8.306 b/s  maxerr   0 yes
+santarem         hybrid k>=2            abs=32      1.865 b/s  maxerr  32 yes
+doha             hybrid k>=2            abs=8       3.864 b/s  maxerr   8 yes
+palliserIslands  hybrid k>=2            abs=8       3.751 b/s  maxerr   8 yes
+erie             A2 golomb ccsds-k      abs=32      1.617 b/s  maxerr  32 yes
+finnmark         hybrid k>=2            abs=8       4.234 b/s  maxerr   8 yes
+doha             hybrid k>=2            abs=32      2.108 b/s  maxerr  32 yes
+palliserIslands  hybrid k>=2            abs=32      2.067 b/s  maxerr  32 yes
+santarem         hybrid k>=3            lossless    7.638 b/s  maxerr   0 yes
+finnmark         hybrid k>=2            abs=32      2.396 b/s  maxerr  32 yes
+santarem         hybrid k>=3            abs=8       3.551 b/s  maxerr   8 yes
+doha             hybrid k>=3            lossless    7.931 b/s  maxerr   0 yes
+palliserIslands  hybrid k>=3            lossless    7.820 b/s  maxerr   0 yes
+santarem         hybrid k>=3            abs=32      1.865 b/s  maxerr  32 yes
+finnmark         hybrid k>=3            lossless    8.306 b/s  maxerr   0 yes
+doha             hybrid k>=3            abs=8       3.853 b/s  maxerr   8 yes
+palliserIslands  hybrid k>=3            abs=8       3.729 b/s  maxerr   8 yes
+finnmark         hybrid k>=3            abs=8       4.230 b/s  maxerr   8 yes
+doha             hybrid k>=3            abs=32      2.108 b/s  maxerr  32 yes
+palliserIslands  hybrid k>=3            abs=32      2.064 b/s  maxerr  32 yes
+santarem         C range2               lossless    7.622 b/s  maxerr   0 yes
+finnmark         hybrid k>=3            abs=32      2.396 b/s  maxerr  32 yes
+santarem         C range2               abs=8       3.542 b/s  maxerr   8 yes
+doha             C range2               lossless    7.903 b/s  maxerr   0 yes
+palliserIslands  C range2               lossless    7.696 b/s  maxerr   0 yes
+santarem         C range2               abs=32      1.848 b/s  maxerr  32 yes
+finnmark         C range2               lossless    8.277 b/s  maxerr   0 yes
+doha             C range2               abs=8       3.827 b/s  maxerr   8 yes
+palliserIslands  C range2               abs=8       3.677 b/s  maxerr   8 yes
+santarem         A2 golomb ccsds-k      lossless    7.638 b/s  maxerr   0 yes
+doha             C range2               abs=32      2.094 b/s  maxerr  32 yes
+finnmark         C range2               abs=8       4.203 b/s  maxerr   8 yes
+palliserIslands  C range2               abs=32      2.033 b/s  maxerr  32 yes
+santarem         A2 golomb ccsds-k      abs=8       3.597 b/s  maxerr   8 yes
+doha             A2 golomb ccsds-k      lossless    7.931 b/s  maxerr   0 yes
+finnmark         C range2               abs=32      2.385 b/s  maxerr  32 yes
+palliserIslands  A2 golomb ccsds-k      lossless    7.820 b/s  maxerr   0 yes
+santarem         A2 golomb ccsds-k      abs=32      1.944 b/s  maxerr  32 yes
+doha             A2 golomb ccsds-k      abs=8       3.883 b/s  maxerr   8 yes
+finnmark         A2 golomb ccsds-k      lossless    8.306 b/s  maxerr   0 yes
+palliserIslands  A2 golomb ccsds-k      abs=8       3.786 b/s  maxerr   8 yes
+doha             A2 golomb ccsds-k      abs=32      2.200 b/s  maxerr  32 yes
+palliserIslands  A2 golomb ccsds-k      abs=32      2.177 b/s  maxerr  32 yes
+finnmark         A2 golomb ccsds-k      abs=8       4.244 b/s  maxerr   8 yes
+finnmark         A2 golomb ccsds-k      abs=32      2.470 b/s  maxerr  32 yes
+wrote 230 rows to ../../results/custom_v2/hypso1.csv

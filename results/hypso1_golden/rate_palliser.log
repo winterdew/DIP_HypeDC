@@ -1,0 +1,25 @@
+3-D integer datasets: [('products/dn', (956, 684, 120), dtype('uint16'))]
+using products/dn: shape (956, 684, 120) dtype uint16 min 405 max 36855
+cube X=684 Y=956 B=120, D=16 bits, abs_limit=None
+  frames    0-  43: 7.399 bits/sample -> 1.670 MB/s at 22 fps  OVER USB  (32 s)
+  frames   44-  87: 7.176 bits/sample -> 1.620 MB/s at 22 fps  OVER USB  (32 s)
+  frames   88- 131: 7.250 bits/sample -> 1.636 MB/s at 22 fps  OVER USB  (31 s)
+  frames  132- 175: 7.356 bits/sample -> 1.660 MB/s at 22 fps  OVER USB  (31 s)
+  frames  176- 219: 7.378 bits/sample -> 1.665 MB/s at 22 fps  OVER USB  (30 s)
+  frames  220- 263: 7.324 bits/sample -> 1.653 MB/s at 22 fps  OVER USB  (35 s)
+  frames  264- 307: 7.243 bits/sample -> 1.635 MB/s at 22 fps  OVER USB  (35 s)
+  frames  308- 351: 7.386 bits/sample -> 1.667 MB/s at 22 fps  OVER USB  (36 s)
+  frames  352- 395: 8.063 bits/sample -> 1.820 MB/s at 22 fps  OVER USB  (34 s)
+  frames  396- 439: 7.778 bits/sample -> 1.756 MB/s at 22 fps  OVER USB  (26 s)
+  frames  440- 483: 7.721 bits/sample -> 1.743 MB/s at 22 fps  OVER USB  (26 s)
+  frames  484- 527: 7.881 bits/sample -> 1.779 MB/s at 22 fps  OVER USB  (26 s)
+  frames  528- 571: 8.000 bits/sample -> 1.806 MB/s at 22 fps  OVER USB  (26 s)
+  frames  572- 615: 7.630 bits/sample -> 1.722 MB/s at 22 fps  OVER USB  (26 s)
+  frames  616- 659: 7.663 bits/sample -> 1.730 MB/s at 22 fps  OVER USB  (28 s)
+  frames  660- 703: 8.016 bits/sample -> 1.809 MB/s at 22 fps  OVER USB  (31 s)
+  frames  704- 747: 7.931 bits/sample -> 1.790 MB/s at 22 fps  OVER USB  (31 s)
+  frames  748- 791: 7.821 bits/sample -> 1.765 MB/s at 22 fps  OVER USB  (31 s)
+  frames  792- 835: 7.892 bits/sample -> 1.781 MB/s at 22 fps  OVER USB  (26 s)
+  frames  836- 879: 7.560 bits/sample -> 1.706 MB/s at 22 fps  OVER USB  (23 s)
+  frames  880- 923: 7.910 bits/sample -> 1.785 MB/s at 22 fps  OVER USB  (23 s)
+SUMMARY palliser-l1a.nc abs=None: mean 7.637 bits/sample = 1.724 MB/s at 22 fps (USB 1.023 MB/s, 169% used); worst 2 s chunk 1.820 MB/s; output queue needed 29.43 MB

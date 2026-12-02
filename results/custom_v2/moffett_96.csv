@@ -1,0 +1,47 @@
+experiment,cube,codec,setting,bytes,bps,ratio,max_err,psnr_mean,psnr_min,sam_mean,sam_max,bound_ok,enc_msamples_s,state_bytes
+anchor,moffett_96,CCSDS P=3,lossless,1266792,4.9091,3.0555,0,inf,inf,0.0,0.0,yes,18.6,
+anchor,moffett_96,CCSDS P=3,abs=8,469861,1.8208,8.238,8,77.142,76.428,0.25228,1.2247,yes,14.4,
+anchor,moffett_96,CCSDS P=3,abs=32,335195,1.299,11.5477,32,66.764,64.682,0.84656,4.5828,yes,9.3,
+anchor,moffett_96,C range P=3,lossless,1200903,4.6538,3.2232,0,inf,inf,0.0,0.0,yes,16.8,9424
+anchor,moffett_96,C range P=3,abs=8,412868,1.6,9.3752,8,76.548,75.951,0.26981,1.2867,yes,21.3,9424
+anchor,moffett_96,C range P=3,abs=32,292860,1.1349,13.217,32,64.802,63.461,1.04594,4.7928,yes,25.8,9424
+1 reset,moffett_96,C cold reset N=1,lossless,1346920,5.2196,2.8738,0,inf,inf,0.0,0.0,yes,16.0,9424
+1 reset,moffett_96,C cold reset N=1,abs=8,511353,1.9816,7.5696,8,76.558,76.392,0.26955,1.245,yes,21.7,9424
+1 reset,moffett_96,C warm reset N=1,lossless,1380638,5.3503,2.8036,0,inf,inf,0.0,0.0,yes,16.8,9424
+1 reset,moffett_96,C warm reset N=1,abs=8,576459,2.2339,6.7146,8,76.562,76.322,0.26939,1.2867,yes,21.7,9424
+1 reset,moffett_96,C cold reset N=8,lossless,1241724,4.812,3.1172,0,inf,inf,0.0,0.0,yes,16.3,9424
+1 reset,moffett_96,C cold reset N=8,abs=8,441121,1.7095,8.7747,8,76.55,76.339,0.26968,1.2867,yes,22.7,9424
+1 reset,moffett_96,C warm reset N=8,lossless,1221788,4.7347,3.1681,0,inf,inf,0.0,0.0,yes,16.8,9424
+1 reset,moffett_96,C warm reset N=8,abs=8,431356,1.6716,8.9734,8,76.567,76.169,0.2693,1.2867,yes,22.9,9424
+1 reset,moffett_96,C cold reset N=32,lossless,1210782,4.6921,3.1969,0,inf,inf,0.0,0.0,yes,17.1,9424
+1 reset,moffett_96,C cold reset N=32,abs=8,416714,1.6149,9.2887,8,76.547,76.219,0.26975,1.2867,yes,22.9,9424
+1 reset,moffett_96,C warm reset N=32,lossless,1204767,4.6688,3.2128,0,inf,inf,0.0,0.0,yes,16.8,9424
+1 reset,moffett_96,C warm reset N=32,abs=8,414911,1.6079,9.329,8,76.582,76.207,0.26875,1.2867,yes,22.0,9424
+2 P sweep,moffett_96,C range P=1,lossless,1207900,4.6809,3.2045,0,inf,inf,0.0,0.0,yes,18.9,7632
+2 P sweep,moffett_96,C range P=1,abs=8,421346,1.6328,9.1866,8,76.546,75.369,0.27006,1.2135,yes,24.3,7632
+2 P sweep,moffett_96,CCSDS P=1,lossless,1264900,4.9018,3.0601,0,inf,inf,0.0,0.0,yes,18.0,
+2 P sweep,moffett_96,CCSDS P=1,abs=8,469210,1.8183,8.2494,8,77.177,76.378,0.25359,1.2214,yes,14.7,
+2 P sweep,moffett_96,C range P=5,lossless,1203877,4.6653,3.2152,0,inf,inf,0.0,0.0,yes,15.6,11216
+2 P sweep,moffett_96,C range P=5,abs=8,418634,1.6223,9.2461,8,76.538,76.092,0.27009,1.2399,yes,20.0,11216
+2 P sweep,moffett_96,CCSDS P=5,lossless,1279781,4.9595,3.0245,0,inf,inf,0.0,0.0,yes,16.8,
+2 P sweep,moffett_96,CCSDS P=5,abs=8,482707,1.8706,8.0188,8,77.059,76.388,0.25397,1.2234,yes,14.1,
+2 P sweep,moffett_96,C range P=8,lossless,1214086,4.7049,3.1882,0,inf,inf,0.0,0.0,yes,14.2,13904
+2 P sweep,moffett_96,C range P=8,abs=8,430052,1.6666,9.0006,8,76.525,76.023,0.27059,1.2573,yes,18.3,13904
+2 P sweep,moffett_96,CCSDS P=8,lossless,1307019,5.065,2.9615,0,inf,inf,0.0,0.0,yes,15.6,
+2 P sweep,moffett_96,CCSDS P=8,abs=8,503762,1.9522,7.6836,8,76.989,76.391,0.25522,1.2372,yes,12.5,
+2 P sweep,moffett_96,C range P=15,lossless,1241361,4.8106,3.1181,0,inf,inf,0.0,0.0,yes,11.8,20176
+2 P sweep,moffett_96,C range P=15,abs=8,453657,1.758,8.5323,8,76.504,76.157,0.27112,1.2434,yes,13.8,20176
+2 P sweep,moffett_96,CCSDS P=15,lossless,1366299,5.2947,2.833,0,inf,inf,0.0,0.0,yes,13.7,
+2 P sweep,moffett_96,CCSDS P=15,abs=8,546877,2.1193,7.0779,8,76.904,76.379,0.25727,1.2463,yes,11.2,
+3 hybrid,moffett_96,hybrid k>=2,lossless,1335856,5.1768,2.8976,0,inf,inf,0.0,0.0,yes,17.3,9424
+3 hybrid,moffett_96,hybrid k>=2,abs=8,454220,1.7602,8.5217,8,76.548,75.951,0.26981,1.2867,yes,24.0,9424
+3 hybrid,moffett_96,hybrid k>=2,abs=32,298601,1.1572,12.9629,32,64.802,63.461,1.04594,4.7928,yes,24.9,9424
+3 hybrid,moffett_96,hybrid k>=3,lossless,1323482,5.1288,2.9246,0,inf,inf,0.0,0.0,yes,17.5,9424
+3 hybrid,moffett_96,hybrid k>=3,abs=8,432149,1.6747,8.9569,8,76.548,75.951,0.26981,1.2867,yes,22.0,9424
+3 hybrid,moffett_96,hybrid k>=3,abs=32,294531,1.1414,13.142,32,64.802,63.461,1.04594,4.7928,yes,24.9,9424
+4 range2,moffett_96,C range2,lossless,1202768,4.661,3.2182,0,inf,inf,0.0,0.0,yes,16.6,10138
+4 range2,moffett_96,C range2,abs=8,416253,1.6131,9.299,8,76.548,75.951,0.26981,1.2867,yes,22.4,10138
+4 range2,moffett_96,C range2,abs=32,297702,1.1537,13.002,32,64.802,63.461,1.04594,4.7928,yes,23.5,10138
+5 golomb rule,moffett_96,A2 golomb ccsds-k,lossless,1337870,5.1846,2.8932,0,inf,inf,0.0,0.0,yes,29.5,8064
+5 golomb rule,moffett_96,A2 golomb ccsds-k,abs=8,532500,2.0636,7.269,8,76.548,75.951,0.26981,1.2867,yes,29.1,8064
+5 golomb rule,moffett_96,A2 golomb ccsds-k,abs=32,402234,1.5588,9.6231,32,64.802,63.461,1.04594,4.7928,yes,29.9,8064

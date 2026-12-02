@@ -1,0 +1,4 @@
+108 runs to do (0 already in results/final_laptop/final.csv)
+doha             CCSDS lossless  7.6170 b/s  max err  0  PSNR inf  SAM 0.0  yes
+doha             CCSDS abs4      4.4558 b/s  max err  4  PSNR 88.091  SAM 0.01372  yes
+doha             CCSDS abs2      5.2931 b/s  max err  2  PSNR 93.32  SAM 0.00751  yes

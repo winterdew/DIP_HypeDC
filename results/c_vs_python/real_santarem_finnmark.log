@@ -1,0 +1,18 @@
+C:/Users/Tatva/Documents/School And Works/IIITH/3-1/Digital_Image_Processing/Project/dataset/hypso1/santarem_2022-09-24T13-52-04Z-l1a.nc: frames 440..455 -> C:/Users/Tatva/AppData/Local/Temp/claude/11729473500d1149/72217081-f11b-4b4f-a917-9aefe7db7192/scratchpad/chunks/santarem_f440x16.npy shape (684, 16, 120), max 17512
+C:/Users/Tatva/Documents/School And Works/IIITH/3-1/Digital_Image_Processing/Project/dataset/hypso1/finnmark_2022-09-25T08-35-15Z-l1a.nc: frames 440..455 -> C:/Users/Tatva/AppData/Local/Temp/claude/11729473500d1149/72217081-f11b-4b4f-a917-9aefe7db7192/scratchpad/chunks/finnmark_f440x16.npy shape (684, 16, 120), max 36855
+PASS  santarem_f440x16.npy lossless              1200888 B
+PASS  santarem_f440x16.npy abs=2                 821911 B
+PASS  santarem_f440x16.npy abs=4                 684293 B
+PASS  santarem_f440x16.npy abs=8                 538721 B
+PASS  santarem_f440x16.npy abs=16                393858 B
+PASS  santarem_f440x16.npy abs=32                271658 B
+PASS  finnmark_f440x16.npy lossless              1300228 B
+PASS  finnmark_f440x16.npy abs=2                 917446 B
+PASS  finnmark_f440x16.npy abs=4                 779531 B
+PASS  finnmark_f440x16.npy abs=8                 632755 B
+PASS  finnmark_f440x16.npy abs=16                484715 B
+PASS  finnmark_f440x16.npy abs=32                345368 B
+
+57/57 cases byte-identical and round-trip exact (Python 168.2 s, C incl. process start 2.2 s)
+
+[exited with code 0]

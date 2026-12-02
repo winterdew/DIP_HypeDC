@@ -1,0 +1,16 @@
+CCSDS lossless | 18.2 Msamples/s | state 
+CCSDS abs=8 | 12.3 Msamples/s | state 
+A lossless | 28.3 Msamples/s | state 4320
+A abs=8 | 23.7 Msamples/s | state 4320
+B noise=8 | 25.9 Msamples/s | state 20708
+C lossless | 12.0 Msamples/s | state 5680
+C abs=8 | 17.4 Msamples/s | state 5680
+B+C noise=8 | 17.6 Msamples/s | state 22068
+CCSDS lossless | 18.6 Msamples/s | state 
+CCSDS abs=8 | 13.2 Msamples/s | state 
+A lossless | 30.0 Msamples/s | state 4320
+A abs=8 | 25.3 Msamples/s | state 4320
+B noise=8 | 25.4 Msamples/s | state 20708
+C lossless | 12.0 Msamples/s | state 5680
+C abs=8 | 17.4 Msamples/s | state 5680
+B+C noise=8 | 18.8 Msamples/s | state 22068

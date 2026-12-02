@@ -1,0 +1,25 @@
+3-D integer datasets: [('products/dn', (956, 684, 120), dtype('uint16'))]
+using products/dn: shape (956, 684, 120) dtype uint16 min 271 max 36855
+cube X=684 Y=956 B=120, D=16 bits, abs_limit=None
+  frames    0-  43: 6.960 bits/sample -> 1.571 MB/s at 22 fps  OVER USB  (26 s)
+  frames   44-  87: 6.889 bits/sample -> 1.555 MB/s at 22 fps  OVER USB  (25 s)
+  frames   88- 131: 6.963 bits/sample -> 1.572 MB/s at 22 fps  OVER USB  (27 s)
+  frames  132- 175: 6.951 bits/sample -> 1.569 MB/s at 22 fps  OVER USB  (27 s)
+  frames  176- 219: 7.353 bits/sample -> 1.660 MB/s at 22 fps  OVER USB  (28 s)
+  frames  220- 263: 7.556 bits/sample -> 1.705 MB/s at 22 fps  OVER USB  (27 s)
+  frames  264- 307: 7.589 bits/sample -> 1.713 MB/s at 22 fps  OVER USB  (29 s)
+  frames  308- 351: 7.527 bits/sample -> 1.699 MB/s at 22 fps  OVER USB  (31 s)
+  frames  352- 395: 7.685 bits/sample -> 1.735 MB/s at 22 fps  OVER USB  (33 s)
+  frames  396- 439: 7.792 bits/sample -> 1.759 MB/s at 22 fps  OVER USB  (31 s)
+  frames  440- 483: 7.917 bits/sample -> 1.787 MB/s at 22 fps  OVER USB  (31 s)
+  frames  484- 527: 7.959 bits/sample -> 1.797 MB/s at 22 fps  OVER USB  (31 s)
+  frames  528- 571: 7.852 bits/sample -> 1.772 MB/s at 22 fps  OVER USB  (35 s)
+  frames  572- 615: 7.769 bits/sample -> 1.754 MB/s at 22 fps  OVER USB  (35 s)
+  frames  616- 659: 7.763 bits/sample -> 1.752 MB/s at 22 fps  OVER USB  (36 s)
+  frames  660- 703: 7.792 bits/sample -> 1.759 MB/s at 22 fps  OVER USB  (32 s)
+  frames  704- 747: 7.658 bits/sample -> 1.729 MB/s at 22 fps  OVER USB  (26 s)
+  frames  748- 791: 7.913 bits/sample -> 1.786 MB/s at 22 fps  OVER USB  (25 s)
+  frames  792- 835: 7.919 bits/sample -> 1.788 MB/s at 22 fps  OVER USB  (26 s)
+  frames  836- 879: 7.893 bits/sample -> 1.782 MB/s at 22 fps  OVER USB  (26 s)
+  frames  880- 923: 7.889 bits/sample -> 1.781 MB/s at 22 fps  OVER USB  (26 s)
+SUMMARY doha-l1a.nc abs=None: mean 7.599 bits/sample = 1.715 MB/s at 22 fps (USB 1.023 MB/s, 168% used); worst 2 s chunk 1.797 MB/s; output queue needed 29.08 MB

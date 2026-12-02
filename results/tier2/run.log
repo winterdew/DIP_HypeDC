@@ -1,0 +1,107 @@
+erie             A2 base             lossless  4.0133 b/s  maxerr 0
+santarem         A2 base             lossless  7.6413 b/s  maxerr 0
+palliserIslands  A2 base             lossless  7.8232 b/s  maxerr 0
+doha             A2 base             lossless  7.9344 b/s  maxerr 0
+finnmark         A2 base             lossless  8.3091 b/s  maxerr 0
+erie             A2 base             abs=8     2.3494 b/s  maxerr 8
+santarem         A2 base             abs=8     3.6006 b/s  maxerr 8
+palliserIslands  A2 base             abs=8     3.7892 b/s  maxerr 8
+finnmark         A2 base             abs=8     4.2472 b/s  maxerr 8
+doha             A2 base             abs=8     3.8866 b/s  maxerr 8
+erie             A2 P=2              lossless  4.0223 b/s  maxerr 0
+santarem         A2 P=2              lossless  7.6846 b/s  maxerr 0
+palliserIslands  A2 P=2              lossless  7.8469 b/s  maxerr 0
+finnmark         A2 P=2              lossless  8.3536 b/s  maxerr 0
+doha             A2 P=2              lossless  7.9754 b/s  maxerr 0
+erie             A2 P=2              abs=8     2.3455 b/s  maxerr 8
+santarem         A2 P=2              abs=8     3.6431 b/s  maxerr 8
+palliserIslands  A2 P=2              abs=8     3.8132 b/s  maxerr 8
+finnmark         A2 P=2              abs=8     4.2916 b/s  maxerr 8
+doha             A2 P=2              abs=8     3.9272 b/s  maxerr 8
+erie             A2 update every 2   lossless  4.0187 b/s  maxerr 0
+santarem         A2 update every 2   lossless  7.6434 b/s  maxerr 0
+finnmark         A2 update every 2   lossless  8.3102 b/s  maxerr 0
+palliserIslands  A2 update every 2   lossless  7.8280 b/s  maxerr 0
+doha             A2 update every 2   lossless  7.9383 b/s  maxerr 0
+erie             A2 update every 2   abs=8     2.3723 b/s  maxerr 8
+santarem         A2 update every 2   abs=8     3.6039 b/s  maxerr 8
+palliserIslands  A2 update every 2   abs=8     3.7944 b/s  maxerr 8
+finnmark         A2 update every 2   abs=8     4.2491 b/s  maxerr 8
+doha             A2 update every 2   abs=8     3.8910 b/s  maxerr 8
+erie             A2 k per line       lossless  4.3077 b/s  maxerr 0
+santarem         A2 k per line       lossless  7.6494 b/s  maxerr 0
+palliserIslands  A2 k per line       lossless  7.8534 b/s  maxerr 0
+erie             A2 k per line       abs=8     2.4361 b/s  maxerr 8
+doha             A2 k per line       lossless  7.9636 b/s  maxerr 0
+finnmark         A2 k per line       lossless  8.3234 b/s  maxerr 0
+erie             A2 all three        lossless  4.3229 b/s  maxerr 0
+santarem         A2 k per line       abs=8     3.6033 b/s  maxerr 8
+palliserIslands  A2 k per line       abs=8     3.8120 b/s  maxerr 8
+doha             A2 k per line       abs=8     3.9069 b/s  maxerr 8
+finnmark         A2 k per line       abs=8     4.2496 b/s  maxerr 8
+erie             A2 all three        abs=8     2.4398 b/s  maxerr 8
+santarem         A2 all three        lossless  7.6956 b/s  maxerr 0
+palliserIslands  A2 all three        lossless  7.8781 b/s  maxerr 0
+doha             A2 all three        lossless  8.0102 b/s  maxerr 0
+finnmark         A2 all three        lossless  8.3687 b/s  maxerr 0
+santarem         A2 all three        abs=8     3.6488 b/s  maxerr 8
+erie             C2 base             lossless  3.2472 b/s  maxerr 0
+palliserIslands  A2 all three        abs=8     3.8364 b/s  maxerr 8
+doha             A2 all three        abs=8     3.9542 b/s  maxerr 8
+finnmark         A2 all three        abs=8     4.2954 b/s  maxerr 8
+erie             C2 base             abs=8     1.7815 b/s  maxerr 8
+santarem         C2 base             lossless  7.6251 b/s  maxerr 0
+doha             C2 base             lossless  7.9064 b/s  maxerr 0
+palliserIslands  C2 base             lossless  7.6990 b/s  maxerr 0
+finnmark         C2 base             lossless  8.2798 b/s  maxerr 0
+erie             C2 P=2              lossless  3.2480 b/s  maxerr 0
+santarem         C2 base             abs=8     3.5448 b/s  maxerr 8
+palliserIslands  C2 base             abs=8     3.6801 b/s  maxerr 8
+doha             C2 base             abs=8     3.8302 b/s  maxerr 8
+finnmark         C2 base             abs=8     4.2064 b/s  maxerr 8
+erie             C2 P=2              abs=8     1.7395 b/s  maxerr 8
+santarem         C2 P=2              lossless  7.6665 b/s  maxerr 0
+erie             C2 update every 2   lossless  3.2586 b/s  maxerr 0
+palliserIslands  C2 P=2              lossless  7.7255 b/s  maxerr 0
+doha             C2 P=2              lossless  7.9469 b/s  maxerr 0
+finnmark         C2 P=2              lossless  8.3232 b/s  maxerr 0
+erie             C2 update every 2   abs=8     1.8589 b/s  maxerr 8
+santarem         C2 P=2              abs=8     3.5856 b/s  maxerr 8
+doha             C2 P=2              abs=8     3.8714 b/s  maxerr 8
+palliserIslands  C2 P=2              abs=8     3.7093 b/s  maxerr 8
+finnmark         C2 P=2              abs=8     4.2523 b/s  maxerr 8
+erie             C2 k per line       lossless  3.2843 b/s  maxerr 0
+santarem         C2 update every 2   lossless  7.6273 b/s  maxerr 0
+doha             C2 update every 2   lossless  7.9100 b/s  maxerr 0
+palliserIslands  C2 update every 2   lossless  7.7043 b/s  maxerr 0
+finnmark         C2 update every 2   lossless  8.2811 b/s  maxerr 0
+erie             C2 k per line       abs=8     1.8146 b/s  maxerr 8
+santarem         C2 update every 2   abs=8     3.5494 b/s  maxerr 8
+doha             C2 update every 2   abs=8     3.8350 b/s  maxerr 8
+palliserIslands  C2 update every 2   abs=8     3.6858 b/s  maxerr 8
+finnmark         C2 update every 2   abs=8     4.2085 b/s  maxerr 8
+erie             C2 all three        lossless  3.2921 b/s  maxerr 0
+santarem         C2 k per line       lossless  7.6278 b/s  maxerr 0
+doha             C2 k per line       lossless  7.9097 b/s  maxerr 0
+erie             C2 all three        abs=8     1.8000 b/s  maxerr 8
+palliserIslands  C2 k per line       lossless  7.6937 b/s  maxerr 0
+finnmark         C2 k per line       lossless  8.2749 b/s  maxerr 0
+santarem         C2 k per line       abs=8     3.5453 b/s  maxerr 8
+doha             C2 k per line       abs=8     3.8334 b/s  maxerr 8
+palliserIslands  C2 k per line       abs=8     3.6772 b/s  maxerr 8
+finnmark         C2 k per line       abs=8     4.2024 b/s  maxerr 8
+santarem         C2 all three        lossless  7.6718 b/s  maxerr 0
+doha             C2 all three        lossless  7.9531 b/s  maxerr 0
+palliserIslands  C2 all three        lossless  7.7238 b/s  maxerr 0
+finnmark         C2 all three        lossless  8.3193 b/s  maxerr 0
+santarem         C2 all three        abs=8     3.5912 b/s  maxerr 8
+doha             C2 all three        abs=8     3.8792 b/s  maxerr 8
+palliserIslands  C2 all three        abs=8     3.7108 b/s  maxerr 8
+finnmark         C2 all three        abs=8     4.2494 b/s  maxerr 8
+
+mean bits/sample over captures (% vs base)
+A2 lossless  base: 7.1443 (+0.00%) | P=2: 7.1766 (+0.45%) | update every 2: 7.1477 (+0.05%) | k per line: 7.2195 (+1.05%) | all three: 7.2551 (+1.55%)
+A2 abs=8     base: 3.5746 (+0.00%) | P=2: 3.6041 (+0.83%) | update every 2: 3.5821 (+0.21%) | k per line: 3.6016 (+0.75%) | all three: 3.6349 (+1.69%)
+C2 lossless  base: 6.9515 (+0.00%) | P=2: 6.9820 (+0.44%) | update every 2: 6.9563 (+0.07%) | k per line: 6.9581 (+0.09%) | all three: 6.9920 (+0.58%)
+C2 abs=8     base: 3.4086 (+0.00%) | P=2: 3.4316 (+0.68%) | update every 2: 3.4275 (+0.56%) | k per line: 3.4146 (+0.18%) | all three: 3.4461 (+1.10%)
+wrote results/tier2/hypso1_tier2.csv

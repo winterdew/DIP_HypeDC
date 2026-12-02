@@ -1,0 +1,43 @@
+reference A3S110 doha lossless: 77824711 bytes, 1188 blocks (3 s)
+reference A3S110 palliserIslands lossless: 76733888 bytes, 1171 blocks (4 s)
+reference A3S110 erie lossless: 39364681 bytes, 601 blocks (3 s)
+reference A3S110 santarem lossless: 74950016 bytes, 1144 blocks (3 s)
+reference A3S110 finnmark lossless: 81499936 bytes, 1244 blocks (3 s)
+reference A3S110 doha abs8: 38121816 bytes, 582 blocks (4 s)
+reference A3S110 palliserIslands abs8: 37166210 bytes, 568 blocks (4 s)
+reference A3S110 erie abs8: 23043762 bytes, 352 blocks (3 s)
+reference A3S110 santarem abs8: 35317116 bytes, 539 blocks (4 s)
+reference A3S110 finnmark abs8: 41659177 bytes, 636 blocks (4 s)
+board firmware: HSC static bench
+
+=== A3S110 doha lossless paced=1: run A3S110 doha.bip 684 956 120 16 0 32 1 -1 -1 3 22
+    bps=7.9344  byte_exact=yes  crc_blocks_ok=1188/1188  cycles_per_sample=130.82  compute_msps=1.835  late_lines=86  max_backlog=2  producer_work_cps=130.82  consumer_work_cps=20.28  effective_cps=132.90  effective_msps=1.806  reader_cps=19.48  compress_cps=132.76  consume_cps=113.42
+
+=== A3S110 palliserIslands lossless paced=1: run A3S110 palliser.bip 684 956 120 16 0 32 1 -1 -1 3 22
+    bps=7.8232  byte_exact=yes  crc_blocks_ok=1171/1171  cycles_per_sample=130.83  compute_msps=1.834  late_lines=103  max_backlog=1  producer_work_cps=130.79  consumer_work_cps=20.25  effective_cps=132.90  effective_msps=1.806  reader_cps=19.68  compress_cps=132.76  consume_cps=113.22
+
+=== A3S110 erie lossless paced=1: run A3S110 erie.bip 684 956 120 16 0 32 1 -1 -1 3 22
+    bps=4.0133  byte_exact=yes  crc_blocks_ok=601/601  cycles_per_sample=127.34  compute_msps=1.885  late_lines=68  max_backlog=1  producer_work_cps=127.34  consumer_work_cps=-7.87  effective_cps=132.90  effective_msps=1.806  reader_cps=19.87  compress_cps=130.88  consume_cps=113.03
+
+=== A3S110 santarem lossless paced=1: run A3S110 santarem.bip 684 956 120 16 0 32 1 -1 -1 3 22
+    bps=7.6413  byte_exact=yes  crc_blocks_ok=1144/1144  cycles_per_sample=130.78  compute_msps=1.835  late_lines=80  max_backlog=1  producer_work_cps=130.77  consumer_work_cps=19.57  effective_cps=132.90  effective_msps=1.806  reader_cps=19.53  compress_cps=132.76  consume_cps=113.37
+
+=== A3S110 finnmark lossless paced=1: run A3S110 finnmark.bip 684 956 120 16 0 32 1 -1 -1 3 22
+    bps=8.3091  byte_exact=yes  crc_blocks_ok=1244/1244  cycles_per_sample=131.05  compute_msps=1.831  late_lines=317  max_backlog=2  producer_work_cps=130.86  consumer_work_cps=21.48  effective_cps=132.90  effective_msps=1.806  reader_cps=19.63  compress_cps=132.76  consume_cps=113.27
+
+=== A3S110 doha abs8 paced=1: run A3S110 doha.bip 684 956 120 16 0 32 1 8 -1 3 22
+    bps=3.8866  byte_exact=yes  crc_blocks_ok=582/582  cycles_per_sample=118.67  compute_msps=2.022  late_lines=19  max_backlog=1  producer_work_cps=118.67  consumer_work_cps=8.00  effective_cps=132.89  effective_msps=1.806  reader_cps=19.90  compress_cps=122.94  consume_cps=112.99
+
+=== A3S110 palliserIslands abs8 paced=1: run A3S110 palliser.bip 684 956 120 16 0 32 1 8 -1 3 22
+    bps=3.7892  byte_exact=yes  crc_blocks_ok=568/568  cycles_per_sample=118.57  compute_msps=2.024  late_lines=15  max_backlog=1  producer_work_cps=118.57  consumer_work_cps=6.44  effective_cps=132.89  effective_msps=1.806  reader_cps=19.88  compress_cps=122.94  consume_cps=113.01
+
+=== A3S110 erie abs8 paced=1: run A3S110 erie.bip 684 956 120 16 0 32 1 8 -1 3 22
+    bps=2.3494  byte_exact=yes  crc_blocks_ok=352/352  cycles_per_sample=118.18  compute_msps=2.031  late_lines=12  max_backlog=1  producer_work_cps=118.18  consumer_work_cps=-12.74  effective_cps=132.89  effective_msps=1.806  reader_cps=19.81  compress_cps=121.80  consume_cps=113.08
+
+=== A3S110 santarem abs8 paced=1: run A3S110 santarem.bip 684 956 120 16 0 32 1 8 -1 3 22
+    bps=3.6006  byte_exact=yes  crc_blocks_ok=539/539  cycles_per_sample=118.46  compute_msps=2.026  late_lines=15  max_backlog=1  producer_work_cps=118.46  consumer_work_cps=8.88  effective_cps=132.89  effective_msps=1.806  reader_cps=19.88  compress_cps=122.80  consume_cps=113.00
+
+=== A3S110 finnmark abs8 paced=1: run A3S110 finnmark.bip 684 956 120 16 0 32 1 8 -1 3 22
+    bps=4.2472  byte_exact=yes  crc_blocks_ok=636/636  cycles_per_sample=118.90  compute_msps=2.018  late_lines=12  max_backlog=1  producer_work_cps=118.89  consumer_work_cps=11.02  effective_cps=132.89  effective_msps=1.806  reader_cps=19.95  compress_cps=123.29  consume_cps=112.93
+
+appended 10 rows to results/esp32_dual/realtime_full.csv

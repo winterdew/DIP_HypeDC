@@ -1,0 +1,31 @@
+C:/Users/Tatva/Documents/School And Works/IIITH/3-1/Digital_Image_Processing/Project/dataset/hypso1/doha_2022-09-12T06-38-31Z-l1a.nc: frames 440..455 -> C:/Users/Tatva/AppData/Local/Temp/claude/11729473500d1149/72217081-f11b-4b4f-a917-9aefe7db7192/scratchpad/chunks/doha_f440x16.npy shape (684, 16, 120), max 33424
+C:/Users/Tatva/Documents/School And Works/IIITH/3-1/Digital_Image_Processing/Project/dataset/hypso1/palliserIslands_2022-10-22T19-19-15Z-l1a.nc: frames 440..455 -> C:/Users/Tatva/AppData/Local/Temp/claude/11729473500d1149/72217081-f11b-4b4f-a917-9aefe7db7192/scratchpad/chunks/palliser_f440x16.npy shape (684, 16, 120), max 36855
+C:/Users/Tatva/Documents/School And Works/IIITH/3-1/Digital_Image_Processing/Project/dataset/hypso1/erie_2022-09-21T15-52-04Z-l1a.nc: frames 880..895 -> C:/Users/Tatva/AppData/Local/Temp/claude/11729473500d1149/72217081-f11b-4b4f-a917-9aefe7db7192/scratchpad/chunks/erie_f880x16.npy shape (684, 16, 120), max 36855
+PASS  moffett_96.npy lossless                    1266792 B
+PASS  moffett_96.npy abs=2                       727733 B
+PASS  moffett_96.npy abs=4                       584004 B
+PASS  moffett_96.npy abs=8                       469861 B
+PASS  moffett_96.npy abs=16                      389031 B
+PASS  moffett_96.npy abs=32                      335195 B
+PASS  doha_f440x16.npy lossless                  1299412 B
+PASS  doha_f440x16.npy abs=2                     915832 B
+PASS  doha_f440x16.npy abs=4                     778366 B
+PASS  doha_f440x16.npy abs=8                     631977 B
+PASS  doha_f440x16.npy abs=16                    484985 B
+PASS  doha_f440x16.npy abs=32                    345985 B
+PASS  palliser_f440x16.npy lossless              1301240 B
+PASS  palliser_f440x16.npy abs=2                 920007 B
+PASS  palliser_f440x16.npy abs=4                 782930 B
+PASS  palliser_f440x16.npy abs=8                 637006 B
+PASS  palliser_f440x16.npy abs=16                491424 B
+PASS  palliser_f440x16.npy abs=32                363879 B
+PASS  erie_f880x16.npy lossless                  1324903 B
+PASS  erie_f880x16.npy abs=2                     944474 B
+PASS  erie_f880x16.npy abs=4                     805745 B
+PASS  erie_f880x16.npy abs=8                     657710 B
+PASS  erie_f880x16.npy abs=16                    509087 B
+PASS  erie_f880x16.npy abs=32                    365254 B
+
+69/69 cases byte-identical and round-trip exact (Python 337.4 s, C incl. process start 3.8 s)
+
+[exited with code 0]
