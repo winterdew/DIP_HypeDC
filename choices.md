@@ -13,7 +13,7 @@ Contents:
 8. ESP32-S3 speed, one core
 9. ESP32-S3 speed, two cores, and the real-time run
 10. Current codec choice
-11. Final evaluation plan (not run yet)
+11. Final evaluation: plan and results
 12. Open items
 
 ---
@@ -286,13 +286,13 @@ Best results, first 128 lines of Doha, effective cycles/sample (real time = 133)
 ## 10. Current codec choice
 
 - **Demo codec: A3** (output = A2), split over two cores at k = 110. It is the only codec that keeps up with 22 fps on the ESP32-S3, with ~7 KB of codec state, leaving room for Wi-Fi. Cost: +3.9% bits lossless, +8.3% at max error 8 vs CCSDS (whole-capture laptop numbers).
-- **C3** (output = C2) compresses better (+1.1% / +3.3% vs CCSDS, and much better than A2 on dark scenes such as Erie), but reaches only 42-63% of real time on the ESP. It stays in the comparison.
+- **C3** (output = C2) compresses better (+1.1% / +3.3% vs CCSDS, and much better than A2 on dark scenes such as Erie), but reaches only 39-60% of real time on the ESP over full captures (up to 72% on dark Erie). It stays in the comparison.
 - **CCSDS-123** is the baseline: static test on the ESP (~2x faster with two cores, about half of real time).
 - Not pursued: B / B+C (noise-adaptive bounds), hybrid coder, tier-2 options (bitstream changes; costs measured above).
 
 ---
 
-## 11. Final evaluation plan (not run yet)
+## 11. Final evaluation: plan and results
 
 Common settings:
 - 5 HYPSO-1 captures + the Moffett crop.
@@ -322,13 +322,72 @@ Report tables:
 - real-time results;
 - ESP memory use.
 
-Results will go to `results/final_laptop/` and `results/final_esp/`.
+Results are in `results/final_laptop/`, `results/final_esp/`, tables in `results/final_summary.md`
+(`custom_coder/experiments/summarize_final.py`), figures in `results/final_figures/` (`plot_final.py`).
+
+### Results (run 2026-12-02)
+
+**Verification.**
+- Laptop: 108/108 runs decoded correctly (lossless exact, every near-lossless run within its bound).
+- ESP: **88/88 board runs byte-exact** (36 CCSDS, 30 A3 paced, 10 C3, 12 Moffett A2/C2).
+
+**Compression, mean bits/sample over the 5 HYPSO-1 captures** (32-line segments; % vs CCSDS):
+
+| setting | CCSDS | A3 | C3 |
+|---|---|---|---|
+| lossless | 6.900 | 7.144 (+3.5%) | 6.952 (+0.7%) |
+| max err 2 | 4.848 | 5.097 (+5.1%) | 4.931 (+1.7%) |
+| max err 4 | 4.108 | 4.358 (+6.1%) | 4.192 (+2.1%) |
+| max err 8 | 3.324 | 3.575 (+7.6%) | 3.409 (+2.6%) |
+| max err 16 | 2.545 | 2.790 (+9.6%) | 2.604 (+2.3%) |
+| max err 32 | 1.848 | 2.085 (+12.9%) | 1.886 (+2.1%) |
+
+- Per capture:
+  - C3 is 17-26% *better* than CCSDS on Erie (dark lake) and 6-13% better on Moffett.
+  - On the bright captures CCSDS leads C3 by 4-10% and A3 by 4-13%.
+  - A3's gap grows with the error limit.
+- Quality:
+  - A3 and C3 reconstruct identically (same predictor and quantizer).
+  - Mean PSNR is 0.15-0.35 dB below CCSDS at the same max error, e.g. 82.55 vs 82.90 dB at max error 8.
+  - Mean SAM is almost equal: 0.0231 vs 0.0227 degrees at max error 8.
+- Cost of 32-line segments for CCSDS (vs one image per capture): +0.4% lossless to +1.2% at max error 32 on HYPSO-1; about +2% on the small Moffett crop.
+- Output at 22 fps:
+  - Lossless: 12.5-12.9 Mbit/s mean, up to 15.0 Mbit/s on the brightest capture.
+  - Max error 8: 6.0-6.5 Mbit/s mean.
+
+**ESP32-S3, CCSDS-123 static test** (ccsdsS80, Moffett ccsdsS150, unpaced):
+- Speed:
+  - Lossless: 260-264 cycles/sample = 0.91 M samples/s = 50% of 22 fps.
+  - Max error 2-32: 285-288 cycles/sample = 0.84 M samples/s = 46%.
+  - Moffett: 260 / 288-290.
+- One core: 514 / 538 (128-line measurement).
+- Internal RAM left: 92.6 KB.
+
+**ESP32-S3, A3S110 paced at 22 fps** (30 runs = 5 captures x 6 settings): **real time in every run**.
+- Every capture is finished 43.45 s after the start, i.e. as the last line arrives.
+- Core 1 work:
+  - Lossless: 128-132 cycles/sample (budget 133).
+  - Max error 2-32: 117-119.
+- Worst line on core 1: 45.3 ms lossless, 40-43 ms lossy (line period 45.45 ms).
+- Late lines (finished after the next line arrived):
+  - Lossless: 155-170 on the bright captures, 25 on Erie.
+  - Lossy: 10-18 per capture.
+- Backlog never above 2 lines (8 buffers), so no input is lost.
+- Internal RAM left: 219.7 KB. That is enough for the Wi-Fi stack (75-99 KB).
+
+**ESP32-S3, C3S120R** (unpaced, full captures):
+- Lossless: 324-341 cycles/sample on the bright captures (39-41% of 22 fps), 224 on Erie (59%).
+- Max error 8: 220-238 (56-60%), 184 on Erie (72%).
+- Slower than the 315 / 211 measured on the first 128 lines of Doha: the range coder's cost depends on the content.
+
+**ESP32-S3, Moffett, one core** (signed data, so the A2/C2 code):
+- A2: 281-296 cycles/sample.
+- C2: 352-412 cycles/sample.
 
 ---
 
 ## 12. Open items
 
-- Run the final evaluation (section 11).
 - Demo firmware: A3S110 + Wi-Fi via the phone hotspot. First measure the hotspot's throughput with iperf and check that it lets two clients talk to each other (client isolation).
 - Report per-class (sea / land / cloud) bit rates using the label masks (optional).
 - Literature comparison on the CCSDS MHDC corpus, if it can be obtained (optional).

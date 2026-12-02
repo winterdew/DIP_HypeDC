@@ -1,0 +1,43 @@
+reference C3S120R doha lossless: 77550370 bytes, 1184 blocks (7 s)
+reference C3S120R doha abs8: 37569120 bytes, 574 blocks (5 s)
+reference C3S120R palliserIslands lossless: 75516206 bytes, 1153 blocks (7 s)
+reference C3S120R palliserIslands abs8: 36096560 bytes, 551 blocks (5 s)
+reference C3S120R erie lossless: 31849946 bytes, 486 blocks (4 s)
+reference C3S120R erie abs8: 17474433 bytes, 267 blocks (4 s)
+reference C3S120R santarem lossless: 74791336 bytes, 1142 blocks (7 s)
+reference C3S120R santarem abs8: 34768983 bytes, 531 blocks (5 s)
+reference C3S120R finnmark lossless: 81213141 bytes, 1240 blocks (7 s)
+reference C3S120R finnmark abs8: 41258889 bytes, 630 blocks (5 s)
+board firmware: HSC static bench
+
+=== C3S120R doha lossless paced=0: run C3S120R doha.bip 684 956 120 16 0 32 0 -1 -1 3 22
+    bps=7.9064  byte_exact=yes  crc_blocks_ok=1184/1184  cycles_per_sample=331.81  compute_msps=0.723  late_lines=0  max_backlog=0  producer_work_cps=154.64  consumer_work_cps=331.86  effective_cps=332.00  effective_msps=0.723  reader_cps=15.58  compress_cps=316.26  consume_cps=331.96
+
+=== C3S120R doha abs8 paced=0: run C3S120R doha.bip 684 956 120 16 0 32 0 8 -1 3 22
+    bps=3.8302  byte_exact=yes  crc_blocks_ok=574/574  cycles_per_sample=227.79  compute_msps=1.054  late_lines=0  max_backlog=0  producer_work_cps=138.50  consumer_work_cps=227.82  effective_cps=227.96  effective_msps=1.053  reader_cps=15.15  compress_cps=212.67  consume_cps=227.94
+
+=== C3S120R palliserIslands lossless paced=0: run C3S120R palliser.bip 684 956 120 16 0 32 0 -1 -1 3 22
+    bps=7.6990  byte_exact=yes  crc_blocks_ok=1153/1153  cycles_per_sample=328.05  compute_msps=0.732  late_lines=0  max_backlog=0  producer_work_cps=154.71  consumer_work_cps=328.10  effective_cps=328.24  effective_msps=0.731  reader_cps=15.56  compress_cps=312.53  consume_cps=328.20
+
+=== C3S120R palliserIslands abs8 paced=0: run C3S120R palliser.bip 684 956 120 16 0 32 0 8 -1 3 22
+    bps=3.6801  byte_exact=yes  crc_blocks_ok=551/551  cycles_per_sample=224.05  compute_msps=1.071  late_lines=0  max_backlog=0  producer_work_cps=138.76  consumer_work_cps=224.08  effective_cps=224.22  effective_msps=1.070  reader_cps=15.15  compress_cps=208.92  consume_cps=224.19
+
+=== C3S120R erie lossless paced=0: run C3S120R erie.bip 684 956 120 16 0 32 0 -1 -1 3 22
+    bps=3.2472  byte_exact=yes  crc_blocks_ok=486/486  cycles_per_sample=223.59  compute_msps=1.073  late_lines=0  max_backlog=0  producer_work_cps=150.68  consumer_work_cps=223.64  effective_cps=223.77  effective_msps=1.073  reader_cps=15.26  compress_cps=208.36  consume_cps=223.74
+
+=== C3S120R erie abs8 paced=0: run C3S120R erie.bip 684 956 120 16 0 32 0 8 -1 3 22
+    bps=1.7815  byte_exact=yes  crc_blocks_ok=267/267  cycles_per_sample=184.04  compute_msps=1.304  late_lines=0  max_backlog=0  producer_work_cps=138.71  consumer_work_cps=184.07  effective_cps=184.21  effective_msps=1.303  reader_cps=15.70  compress_cps=168.37  consume_cps=184.18
+
+=== C3S120R santarem lossless paced=0: run C3S120R santarem.bip 684 956 120 16 0 32 0 -1 -1 3 22
+    bps=7.6251  byte_exact=yes  crc_blocks_ok=1142/1142  cycles_per_sample=324.45  compute_msps=0.740  late_lines=0  max_backlog=0  producer_work_cps=154.82  consumer_work_cps=324.49  effective_cps=324.63  effective_msps=0.739  reader_cps=15.54  compress_cps=308.94  consume_cps=324.59
+
+=== C3S120R santarem abs8 paced=0: run C3S120R santarem.bip 684 956 120 16 0 32 0 8 -1 3 22
+    bps=3.5448  byte_exact=yes  crc_blocks_ok=531/531  cycles_per_sample=219.80  compute_msps=1.092  late_lines=0  max_backlog=0  producer_work_cps=138.69  consumer_work_cps=219.83  effective_cps=219.97  effective_msps=1.091  reader_cps=15.19  compress_cps=204.64  consume_cps=219.94
+
+=== C3S120R finnmark lossless paced=0: run C3S120R finnmark.bip 684 956 120 16 0 32 0 -1 -1 3 22
+    bps=8.2798  byte_exact=yes  crc_blocks_ok=1240/1240  cycles_per_sample=341.03  compute_msps=0.704  late_lines=0  max_backlog=0  producer_work_cps=154.46  consumer_work_cps=341.08  effective_cps=341.21  effective_msps=0.703  reader_cps=15.63  compress_cps=325.43  consume_cps=341.18
+
+=== C3S120R finnmark abs8 paced=0: run C3S120R finnmark.bip 684 956 120 16 0 32 0 8 -1 3 22
+    bps=4.2064  byte_exact=yes  crc_blocks_ok=630/630  cycles_per_sample=237.40  compute_msps=1.011  late_lines=0  max_backlog=0  producer_work_cps=138.68  consumer_work_cps=237.43  effective_cps=237.57  effective_msps=1.010  reader_cps=15.13  compress_cps=222.30  consume_cps=237.54
+
+appended 10 rows to results/final_esp/c3.csv

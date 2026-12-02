@@ -1,0 +1,51 @@
+reference A2 moffett lossless: 1342278 bytes, 21 blocks (0 s)
+reference A2 moffett abs2: 800199 bytes, 13 blocks (0 s)
+reference A2 moffett abs4: 648589 bytes, 10 blocks (0 s)
+reference A2 moffett abs8: 535111 bytes, 9 blocks (0 s)
+reference A2 moffett abs16: 458420 bytes, 7 blocks (0 s)
+reference A2 moffett abs32: 403865 bytes, 7 blocks (0 s)
+reference C2 moffett lossless: 1206607 bytes, 19 blocks (0 s)
+reference C2 moffett abs2: 671555 bytes, 11 blocks (0 s)
+reference C2 moffett abs4: 529214 bytes, 9 blocks (0 s)
+reference C2 moffett abs8: 418305 bytes, 7 blocks (0 s)
+reference C2 moffett abs16: 348887 bytes, 6 blocks (0 s)
+reference C2 moffett abs32: 297561 bytes, 5 blocks (0 s)
+board firmware: HSC static bench
+
+=== A2 moffett lossless paced=0: run A2 moffett.bip 96 96 224 16 1 32 0 -1 -1 3 22
+    bps=5.2017  byte_exact=yes  crc_blocks_ok=21/21  cycles_per_sample=287.11  compute_msps=0.836  late_lines=0  max_backlog=0  reader_cps=17.54  compress_cps=0.00  consume_cps=0.00
+
+=== A2 moffett abs2 paced=0: run A2 moffett.bip 96 96 224 16 1 32 0 2 -1 3 22
+    bps=3.1010  byte_exact=yes  crc_blocks_ok=13/13  cycles_per_sample=295.54  compute_msps=0.812  late_lines=0  max_backlog=0  reader_cps=17.49  compress_cps=0.00  consume_cps=0.00
+
+=== A2 moffett abs4 paced=0: run A2 moffett.bip 96 96 224 16 1 32 0 4 -1 3 22
+    bps=2.5134  byte_exact=yes  crc_blocks_ok=10/10  cycles_per_sample=289.23  compute_msps=0.830  late_lines=0  max_backlog=0  reader_cps=17.48  compress_cps=0.00  consume_cps=0.00
+
+=== A2 moffett abs8 paced=0: run A2 moffett.bip 96 96 224 16 1 32 0 8 -1 3 22
+    bps=2.0737  byte_exact=yes  crc_blocks_ok=9/9  cycles_per_sample=285.54  compute_msps=0.841  late_lines=0  max_backlog=0  reader_cps=17.47  compress_cps=0.00  consume_cps=0.00
+
+=== A2 moffett abs16 paced=0: run A2 moffett.bip 96 96 224 16 1 32 0 16 -1 3 22
+    bps=1.7765  byte_exact=yes  crc_blocks_ok=7/7  cycles_per_sample=282.93  compute_msps=0.848  late_lines=0  max_backlog=0  reader_cps=17.43  compress_cps=0.00  consume_cps=0.00
+
+=== A2 moffett abs32 paced=0: run A2 moffett.bip 96 96 224 16 1 32 0 32 -1 3 22
+    bps=1.5651  byte_exact=yes  crc_blocks_ok=7/7  cycles_per_sample=281.05  compute_msps=0.854  late_lines=0  max_backlog=0  reader_cps=17.43  compress_cps=0.00  consume_cps=0.00
+
+=== C2 moffett lossless paced=0: run C2 moffett.bip 96 96 224 16 1 32 0 -1 -1 3 22
+    bps=4.6759  byte_exact=yes  crc_blocks_ok=19/19  cycles_per_sample=411.68  compute_msps=0.583  late_lines=0  max_backlog=0  reader_cps=19.67  compress_cps=0.00  consume_cps=0.00
+
+=== C2 moffett abs2 paced=0: run C2 moffett.bip 96 96 224 16 1 32 0 2 -1 3 22
+    bps=2.6024  byte_exact=yes  crc_blocks_ok=11/11  cycles_per_sample=384.50  compute_msps=0.624  late_lines=0  max_backlog=0  reader_cps=19.85  compress_cps=0.00  consume_cps=0.00
+
+=== C2 moffett abs4 paced=0: run C2 moffett.bip 96 96 224 16 1 32 0 4 -1 3 22
+    bps=2.0508  byte_exact=yes  crc_blocks_ok=9/9  cycles_per_sample=374.34  compute_msps=0.641  late_lines=0  max_backlog=0  reader_cps=19.97  compress_cps=0.00  consume_cps=0.00
+
+=== C2 moffett abs8 paced=0: run C2 moffett.bip 96 96 224 16 1 32 0 8 -1 3 22
+    bps=1.6210  byte_exact=yes  crc_blocks_ok=7/7  cycles_per_sample=364.24  compute_msps=0.659  late_lines=0  max_backlog=0  reader_cps=19.90  compress_cps=0.00  consume_cps=0.00
+
+=== C2 moffett abs16 paced=0: run C2 moffett.bip 96 96 224 16 1 32 0 16 -1 3 22
+    bps=1.3520  byte_exact=yes  crc_blocks_ok=6/6  cycles_per_sample=357.47  compute_msps=0.671  late_lines=0  max_backlog=0  reader_cps=19.69  compress_cps=0.00  consume_cps=0.00
+
+=== C2 moffett abs32 paced=0: run C2 moffett.bip 96 96 224 16 1 32 0 32 -1 3 22
+    bps=1.1531  byte_exact=yes  crc_blocks_ok=5/5  cycles_per_sample=352.39  compute_msps=0.681  late_lines=0  max_backlog=0  reader_cps=19.40  compress_cps=0.00  consume_cps=0.00
+
+appended 12 rows to results/final_esp/moffett_hsc.csv

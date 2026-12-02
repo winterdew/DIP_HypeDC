@@ -7,3 +7,141 @@ reference ccsdsS80 doha abs32: 18655029 bytes, 285 blocks (10 s)
 reference ccsdsS80 palliserIslands lossless: 75080681 bytes, 1146 blocks (11 s)
 reference ccsdsS80 palliserIslands abs2: 52366251 bytes, 800 blocks (13 s)
 reference ccsdsS80 palliserIslands abs4: 44166224 bytes, 674 blocks (14 s)
+reference ccsdsS80 palliserIslands abs8: 35484563 bytes, 542 blocks (16 s)
+reference ccsdsS80 palliserIslands abs16: 27004118 bytes, 413 blocks (13 s)
+reference ccsdsS80 palliserIslands abs32: 19695340 bytes, 301 blocks (13 s)
+reference ccsdsS80 erie lossless: 38562288 bytes, 589 blocks (11 s)
+reference ccsdsS80 erie abs2: 28962091 bytes, 442 blocks (12 s)
+reference ccsdsS80 erie abs4: 25548779 bytes, 390 blocks (13 s)
+reference ccsdsS80 erie abs8: 21936555 bytes, 335 blocks (13 s)
+reference ccsdsS80 erie abs16: 18326505 bytes, 280 blocks (12 s)
+reference ccsdsS80 erie abs32: 14912753 bytes, 228 blocks (13 s)
+reference ccsdsS80 santarem lossless: 71832094 bytes, 1097 blocks (11 s)
+reference ccsdsS80 santarem abs2: 49163720 bytes, 751 blocks (14 s)
+reference ccsdsS80 santarem abs4: 40935081 bytes, 625 blocks (13 s)
+reference ccsdsS80 santarem abs8: 32254033 bytes, 493 blocks (14 s)
+reference ccsdsS80 santarem abs16: 23585650 bytes, 360 blocks (15 s)
+reference ccsdsS80 santarem abs32: 16273213 bytes, 249 blocks (13 s)
+reference ccsdsS80 finnmark lossless: 78225210 bytes, 1194 blocks (12 s)
+reference ccsdsS80 finnmark abs2: 55332016 bytes, 845 blocks (14 s)
+reference ccsdsS80 finnmark abs4: 47110228 bytes, 719 blocks (14 s)
+reference ccsdsS80 finnmark abs8: 38331019 bytes, 585 blocks (14 s)
+reference ccsdsS80 finnmark abs16: 29477655 bytes, 450 blocks (14 s)
+reference ccsdsS80 finnmark abs32: 21072600 bytes, 322 blocks (13 s)
+reference ccsdsS150 moffett lossless: 1283136 bytes, 20 blocks (0 s)
+reference ccsdsS150 moffett abs2: 742716 bytes, 12 blocks (0 s)
+reference ccsdsS150 moffett abs4: 596127 bytes, 10 blocks (0 s)
+reference ccsdsS150 moffett abs8: 479469 bytes, 8 blocks (0 s)
+reference ccsdsS150 moffett abs16: 395512 bytes, 7 blocks (0 s)
+reference ccsdsS150 moffett abs32: 340497 bytes, 6 blocks (0 s)
+board firmware: CCSDS static bench
+
+=== ccsdsS80 doha lossless paced=0: run doha.bip 684 956 120 16 0 32 0 -1 -1 3 22 S80
+    bps=7.6170  byte_exact=yes  crc_blocks_ok=1141/1141  cycles_per_sample=263.43  compute_msps=0.911  late_lines=0  max_backlog=0  producer_work_cps=257.76  consumer_work_cps=256.22  effective_cps=263.60  effective_msps=0.910  reader_cps=16.74  compress_cps=263.45  consume_cps=246.85
+
+=== ccsdsS80 doha abs2 paced=0: run doha.bip 684 956 120 16 0 32 0 2 -1 3 22 S80
+    bps=5.2931  byte_exact=yes  crc_blocks_ok=793/793  cycles_per_sample=287.79  compute_msps=0.834  late_lines=0  max_backlog=0  producer_work_cps=287.79  consumer_work_cps=267.32  effective_cps=287.95  effective_msps=0.833  reader_cps=17.01  compress_cps=287.81  consume_cps=270.94
+
+=== ccsdsS80 doha abs4 paced=0: run doha.bip 684 956 120 16 0 32 0 4 -1 3 22 S80
+    bps=4.4558  byte_exact=yes  crc_blocks_ok=667/667  cycles_per_sample=286.81  compute_msps=0.837  late_lines=0  max_backlog=0  producer_work_cps=286.81  consumer_work_cps=264.39  effective_cps=286.97  effective_msps=0.836  reader_cps=17.02  compress_cps=286.83  consume_cps=269.95
+
+=== ccsdsS80 doha abs8 paced=0: run doha.bip 684 956 120 16 0 32 0 8 -1 3 22 S80
+    bps=3.5676  byte_exact=yes  crc_blocks_ok=534/534  cycles_per_sample=286.89  compute_msps=0.837  late_lines=0  max_backlog=0  producer_work_cps=286.89  consumer_work_cps=260.70  effective_cps=287.05  effective_msps=0.836  reader_cps=17.01  compress_cps=286.91  consume_cps=270.04
+
+=== ccsdsS80 doha abs16 paced=0: run doha.bip 684 956 120 16 0 32 0 16 -1 3 22 S80
+    bps=2.6933  byte_exact=yes  crc_blocks_ok=404/404  cycles_per_sample=287.09  compute_msps=0.836  late_lines=0  max_backlog=0  producer_work_cps=287.09  consumer_work_cps=254.95  effective_cps=287.26  effective_msps=0.835  reader_cps=17.03  compress_cps=287.12  consume_cps=270.23
+
+=== ccsdsS80 doha abs32 paced=0: run doha.bip 684 956 120 16 0 32 0 32 -1 3 22 S80
+    bps=1.9019  byte_exact=yes  crc_blocks_ok=285/285  cycles_per_sample=285.05  compute_msps=0.842  late_lines=0  max_backlog=0  producer_work_cps=285.05  consumer_work_cps=242.74  effective_cps=285.21  effective_msps=0.841  reader_cps=17.02  compress_cps=285.07  consume_cps=268.19
+
+=== ccsdsS80 palliserIslands lossless paced=0: run palliser.bip 684 956 120 16 0 32 0 -1 -1 3 22 S80
+    bps=7.6546  byte_exact=yes  crc_blocks_ok=1146/1146  cycles_per_sample=263.53  compute_msps=0.911  late_lines=0  max_backlog=0  producer_work_cps=257.80  consumer_work_cps=256.34  effective_cps=263.69  effective_msps=0.910  reader_cps=16.75  compress_cps=263.55  consume_cps=246.94
+
+=== ccsdsS80 palliserIslands abs2 paced=0: run palliser.bip 684 956 120 16 0 32 0 2 -1 3 22 S80
+    bps=5.3388  byte_exact=yes  crc_blocks_ok=800/800  cycles_per_sample=287.82  compute_msps=0.834  late_lines=0  max_backlog=0  producer_work_cps=287.82  consumer_work_cps=267.34  effective_cps=287.98  effective_msps=0.833  reader_cps=17.03  compress_cps=287.84  consume_cps=270.95
+
+=== ccsdsS80 palliserIslands abs4 paced=0: run palliser.bip 684 956 120 16 0 32 0 4 -1 3 22 S80
+    bps=4.5028  byte_exact=yes  crc_blocks_ok=674/674  cycles_per_sample=286.84  compute_msps=0.837  late_lines=0  max_backlog=0  producer_work_cps=286.84  consumer_work_cps=264.02  effective_cps=287.00  effective_msps=0.836  reader_cps=17.03  compress_cps=286.86  consume_cps=269.97
+
+=== ccsdsS80 palliserIslands abs8 paced=0: run palliser.bip 684 956 120 16 0 32 0 8 -1 3 22 S80
+    bps=3.6177  byte_exact=yes  crc_blocks_ok=542/542  cycles_per_sample=286.90  compute_msps=0.837  late_lines=0  max_backlog=0  producer_work_cps=286.90  consumer_work_cps=259.51  effective_cps=287.07  effective_msps=0.836  reader_cps=17.03  compress_cps=286.93  consume_cps=270.04
+
+=== ccsdsS80 palliserIslands abs16 paced=0: run palliser.bip 684 956 120 16 0 32 0 16 -1 3 22 S80
+    bps=2.7531  byte_exact=yes  crc_blocks_ok=413/413  cycles_per_sample=287.08  compute_msps=0.836  late_lines=0  max_backlog=0  producer_work_cps=287.08  consumer_work_cps=253.15  effective_cps=287.25  effective_msps=0.836  reader_cps=17.02  compress_cps=287.11  consume_cps=270.23
+
+=== ccsdsS80 palliserIslands abs32 paced=0: run palliser.bip 684 956 120 16 0 32 0 32 -1 3 22 S80
+    bps=2.0080  byte_exact=yes  crc_blocks_ok=301/301  cycles_per_sample=285.05  compute_msps=0.842  late_lines=0  max_backlog=0  producer_work_cps=285.05  consumer_work_cps=245.27  effective_cps=285.21  effective_msps=0.841  reader_cps=17.03  compress_cps=285.07  consume_cps=268.18
+
+=== ccsdsS80 erie lossless paced=0: run erie.bip 684 956 120 16 0 32 0 -1 -1 3 22 S80
+    bps=3.9315  byte_exact=yes  crc_blocks_ok=589/589  cycles_per_sample=260.15  compute_msps=0.923  late_lines=0  max_backlog=0  producer_work_cps=259.39  consumer_work_cps=240.71  effective_cps=260.31  effective_msps=0.922  reader_cps=16.80  compress_cps=260.17  consume_cps=243.51
+
+=== ccsdsS80 erie abs2 paced=0: run erie.bip 684 956 120 16 0 32 0 2 -1 3 22 S80
+    bps=2.9527  byte_exact=yes  crc_blocks_ok=442/442  cycles_per_sample=286.59  compute_msps=0.837  late_lines=0  max_backlog=0  producer_work_cps=286.59  consumer_work_cps=252.26  effective_cps=286.76  effective_msps=0.837  reader_cps=17.00  compress_cps=286.62  consume_cps=269.75
+
+=== ccsdsS80 erie abs4 paced=0: run erie.bip 684 956 120 16 0 32 0 4 -1 3 22 S80
+    bps=2.6047  byte_exact=yes  crc_blocks_ok=390/390  cycles_per_sample=286.87  compute_msps=0.837  late_lines=0  max_backlog=0  producer_work_cps=286.87  consumer_work_cps=251.03  effective_cps=287.04  effective_msps=0.836  reader_cps=17.02  compress_cps=286.90  consume_cps=270.02
+
+=== ccsdsS80 erie abs8 paced=0: run erie.bip 684 956 120 16 0 32 0 8 -1 3 22 S80
+    bps=2.2365  byte_exact=yes  crc_blocks_ok=335/335  cycles_per_sample=287.35  compute_msps=0.835  late_lines=0  max_backlog=0  producer_work_cps=287.35  consumer_work_cps=249.97  effective_cps=287.52  effective_msps=0.835  reader_cps=17.01  compress_cps=287.37  consume_cps=270.50
+
+=== ccsdsS80 erie abs16 paced=0: run erie.bip 684 956 120 16 0 32 0 16 -1 3 22 S80
+    bps=1.8684  byte_exact=yes  crc_blocks_ok=280/280  cycles_per_sample=287.61  compute_msps=0.834  late_lines=0  max_backlog=0  producer_work_cps=287.61  consumer_work_cps=248.44  effective_cps=287.78  effective_msps=0.834  reader_cps=17.02  compress_cps=287.64  consume_cps=270.76
+
+=== ccsdsS80 erie abs32 paced=0: run erie.bip 684 956 120 16 0 32 0 32 -1 3 22 S80
+    bps=1.5204  byte_exact=yes  crc_blocks_ok=228/228  cycles_per_sample=285.60  compute_msps=0.840  late_lines=0  max_backlog=0  producer_work_cps=285.60  consumer_work_cps=242.50  effective_cps=285.77  effective_msps=0.840  reader_cps=17.00  compress_cps=285.62  consume_cps=268.76
+
+=== ccsdsS80 santarem lossless paced=0: run santarem.bip 684 956 120 16 0 32 0 -1 -1 3 22 S80
+    bps=7.3234  byte_exact=yes  crc_blocks_ok=1097/1097  cycles_per_sample=262.73  compute_msps=0.913  late_lines=0  max_backlog=0  producer_work_cps=257.79  consumer_work_cps=255.47  effective_cps=262.89  effective_msps=0.913  reader_cps=16.76  compress_cps=262.75  consume_cps=246.13
+
+=== ccsdsS80 santarem abs2 paced=0: run santarem.bip 684 956 120 16 0 32 0 2 -1 3 22 S80
+    bps=5.0123  byte_exact=yes  crc_blocks_ok=751/751  cycles_per_sample=287.75  compute_msps=0.834  late_lines=0  max_backlog=0  producer_work_cps=287.75  consumer_work_cps=266.71  effective_cps=287.92  effective_msps=0.834  reader_cps=17.03  compress_cps=287.77  consume_cps=270.89
+
+=== ccsdsS80 santarem abs4 paced=0: run santarem.bip 684 956 120 16 0 32 0 4 -1 3 22 S80
+    bps=4.1734  byte_exact=yes  crc_blocks_ok=625/625  cycles_per_sample=286.57  compute_msps=0.838  late_lines=0  max_backlog=0  producer_work_cps=286.57  consumer_work_cps=263.55  effective_cps=286.73  effective_msps=0.837  reader_cps=17.01  compress_cps=286.59  consume_cps=269.71
+
+=== ccsdsS80 santarem abs8 paced=0: run santarem.bip 684 956 120 16 0 32 0 8 -1 3 22 S80
+    bps=3.2884  byte_exact=yes  crc_blocks_ok=493/493  cycles_per_sample=286.65  compute_msps=0.837  late_lines=0  max_backlog=0  producer_work_cps=286.65  consumer_work_cps=260.74  effective_cps=286.81  effective_msps=0.837  reader_cps=17.03  compress_cps=286.67  consume_cps=269.78
+
+=== ccsdsS80 santarem abs16 paced=0: run santarem.bip 684 956 120 16 0 32 0 16 -1 3 22 S80
+    bps=2.4046  byte_exact=yes  crc_blocks_ok=360/360  cycles_per_sample=286.87  compute_msps=0.837  late_lines=0  max_backlog=0  producer_work_cps=286.87  consumer_work_cps=249.54  effective_cps=287.03  effective_msps=0.836  reader_cps=17.04  compress_cps=286.89  consume_cps=269.99
+
+=== ccsdsS80 santarem abs32 paced=0: run santarem.bip 684 956 120 16 0 32 0 32 -1 3 22 S80
+    bps=1.6591  byte_exact=yes  crc_blocks_ok=249/249  cycles_per_sample=285.14  compute_msps=0.842  late_lines=0  max_backlog=0  producer_work_cps=285.14  consumer_work_cps=241.37  effective_cps=285.30  effective_msps=0.841  reader_cps=17.02  compress_cps=285.16  consume_cps=268.27
+
+=== ccsdsS80 finnmark lossless paced=0: run finnmark.bip 684 956 120 16 0 32 0 -1 -1 3 22 S80
+    bps=7.9752  byte_exact=yes  crc_blocks_ok=1194/1194  cycles_per_sample=264.23  compute_msps=0.908  late_lines=0  max_backlog=0  producer_work_cps=257.74  consumer_work_cps=257.08  effective_cps=264.39  effective_msps=0.908  reader_cps=16.76  compress_cps=264.26  consume_cps=247.63
+
+=== ccsdsS80 finnmark abs2 paced=0: run finnmark.bip 684 956 120 16 0 32 0 2 -1 3 22 S80
+    bps=5.6412  byte_exact=yes  crc_blocks_ok=845/845  cycles_per_sample=287.84  compute_msps=0.834  late_lines=0  max_backlog=0  producer_work_cps=287.84  consumer_work_cps=268.07  effective_cps=288.01  effective_msps=0.833  reader_cps=17.03  compress_cps=287.87  consume_cps=270.98
+
+=== ccsdsS80 finnmark abs4 paced=0: run finnmark.bip 684 956 120 16 0 32 0 4 -1 3 22 S80
+    bps=4.8030  byte_exact=yes  crc_blocks_ok=719/719  cycles_per_sample=287.06  compute_msps=0.836  late_lines=0  max_backlog=0  producer_work_cps=287.06  consumer_work_cps=265.63  effective_cps=287.22  effective_msps=0.836  reader_cps=17.04  compress_cps=287.08  consume_cps=270.18
+
+=== ccsdsS80 finnmark abs8 paced=0: run finnmark.bip 684 956 120 16 0 32 0 8 -1 3 22 S80
+    bps=3.9079  byte_exact=yes  crc_blocks_ok=585/585  cycles_per_sample=287.13  compute_msps=0.836  late_lines=0  max_backlog=0  producer_work_cps=287.13  consumer_work_cps=263.16  effective_cps=287.30  effective_msps=0.835  reader_cps=17.04  compress_cps=287.16  consume_cps=270.25
+
+=== ccsdsS80 finnmark abs16 paced=0: run finnmark.bip 684 956 120 16 0 32 0 16 -1 3 22 S80
+    bps=3.0053  byte_exact=yes  crc_blocks_ok=450/450  cycles_per_sample=287.31  compute_msps=0.835  late_lines=0  max_backlog=0  producer_work_cps=287.31  consumer_work_cps=258.18  effective_cps=287.47  effective_msps=0.835  reader_cps=17.04  compress_cps=287.33  consume_cps=270.42
+
+=== ccsdsS80 finnmark abs32 paced=0: run finnmark.bip 684 956 120 16 0 32 0 32 -1 3 22 S80
+    bps=2.1484  byte_exact=yes  crc_blocks_ok=322/322  cycles_per_sample=284.95  compute_msps=0.842  late_lines=0  max_backlog=0  producer_work_cps=284.95  consumer_work_cps=245.42  effective_cps=285.12  effective_msps=0.842  reader_cps=17.02  compress_cps=284.98  consume_cps=268.09
+
+=== ccsdsS150 moffett lossless paced=0: run moffett.bip 96 96 224 16 1 32 0 -1 -1 3 22 S150
+    bps=4.9725  byte_exact=yes  crc_blocks_ok=20/20  cycles_per_sample=258.30  compute_msps=0.929  late_lines=0  max_backlog=0  producer_work_cps=258.30  consumer_work_cps=247.09  effective_cps=260.06  effective_msps=0.923  reader_cps=18.10  compress_cps=258.36  consume_cps=241.77
+
+=== ccsdsS150 moffett abs2 paced=0: run moffett.bip 96 96 224 16 1 32 0 2 -1 3 22 S150
+    bps=2.8782  byte_exact=yes  crc_blocks_ok=12/12  cycles_per_sample=287.57  compute_msps=0.835  late_lines=0  max_backlog=0  producer_work_cps=287.57  consumer_work_cps=249.76  effective_cps=289.35  effective_msps=0.829  reader_cps=18.06  compress_cps=287.63  consume_cps=271.08
+
+=== ccsdsS150 moffett abs4 paced=0: run moffett.bip 96 96 224 16 1 32 0 4 -1 3 22 S150
+    bps=2.3101  byte_exact=yes  crc_blocks_ok=10/10  cycles_per_sample=287.47  compute_msps=0.835  late_lines=0  max_backlog=0  producer_work_cps=287.47  consumer_work_cps=246.25  effective_cps=289.25  effective_msps=0.830  reader_cps=17.99  compress_cps=287.55  consume_cps=271.07
+
+=== ccsdsS150 moffett abs8 paced=0: run moffett.bip 96 96 224 16 1 32 0 8 -1 3 22 S150
+    bps=1.8581  byte_exact=yes  crc_blocks_ok=8/8  cycles_per_sample=287.79  compute_msps=0.834  late_lines=0  max_backlog=0  producer_work_cps=287.79  consumer_work_cps=243.43  effective_cps=289.57  effective_msps=0.829  reader_cps=17.99  compress_cps=287.81  consume_cps=271.46
+
+=== ccsdsS150 moffett abs16 paced=0: run moffett.bip 96 96 224 16 1 32 0 16 -1 3 22 S150
+    bps=1.5327  byte_exact=yes  crc_blocks_ok=7/7  cycles_per_sample=288.07  compute_msps=0.833  late_lines=0  max_backlog=0  producer_work_cps=288.07  consumer_work_cps=240.95  effective_cps=289.86  effective_msps=0.828  reader_cps=17.96  compress_cps=288.09  consume_cps=271.76
+
+=== ccsdsS150 moffett abs32 paced=0: run moffett.bip 96 96 224 16 1 32 0 32 -1 3 22 S150
+    bps=1.3195  byte_exact=yes  crc_blocks_ok=6/6  cycles_per_sample=286.22  compute_msps=0.839  late_lines=0  max_backlog=0  producer_work_cps=286.22  consumer_work_cps=237.59  effective_cps=288.00  effective_msps=0.833  reader_cps=17.98  compress_cps=286.20  consume_cps=269.84
+
+appended 36 rows to results/final_esp/ccsds.csv
