@@ -129,6 +129,52 @@ Board: ESP32-S3 (2 cores, 240 MHz, 512 KB internal SRAM, 8 MB octal PSRAM, 16 MB
   - HSC uses its own warm resets every 32 lines (section 6).
   - The standard single-image CCSDS numbers (`results/custom_vs_ccsds/`) are kept as the "standard CCSDS" baseline; the difference to the segmented runs is the cost of the resets.
 
+### Demo design (decided 2026-12-02; link changed from Wi-Fi to wired USB the same day)
+
+Code: firmware `embedded/demo` (copy of the custom_coder bench + output links), web app `demo_webapp/`.
+
+Flow:
+1. The ESP32 is connected to the laptop by **native USB** (TinyUSB CDC, the compressed stream) and by the UART port (CH343: commands, status text; also used for flashing). The web app is served **by the laptop**, not the ESP, and talks to the board over the serial ports.
+2. The user picks:
+   - a HYPSO-1 capture (the 5 captures only, no Moffett);
+   - lossless or a max error m = 2, 4, 8, 16, 32;
+   - **22, 18 or 12 fps** (18 fps = HYPSO-1's design rate; 12 fps is the lossless rate, see below).
+   On Run, the ESP reads the capture from SD and compresses it with **A3 only** (A3S110, two cores), sending running statistics and the compressed stream over USB. The laptop loads the same capture from disk as the reference.
+3. The laptop decodes the stream as it arrives and shows two panels:
+   - reference on the left, decoded image on the right, filling line by line;
+   - an optional heatmap overlay of the per-pixel error.
+
+Why wired USB (measured 2026-12-02, `results/wifi_test/`, `results/wired_test/`):
+- Phone hotspot, both devices clients: 11.1 Mbit/s idle, 6.1 Mbit/s during a run (every packet crosses the air twice).
+- ESP as access point, laptop internet via USB tethering:
+  - 15.4 Mbit/s (40 MHz, channel 1, Wi-Fi buffers in internal RAM; in PSRAM only 4-6 Mbit/s).
+  - But ESP-IDF's TCP path costs **~110 CPU cycles per byte** during a run, so lossless only reached ~13 fps and 22 fps does not fit even lossy.
+- Native USB (TinyUSB, 4 KB endpoint, its task above the encoder's priority): **1.10 MB/s at ~18 cycles/byte**.
+- UART as a second data link is counterproductive:
+  - The ESP-IDF UART send path busy-waits, 780-1170 cycles/byte.
+  - Only 0.2-0.3 MB/s, with occasional lost frames.
+  - Together with USB: 0.46-0.64 MB/s, less than USB alone.
+  - 5 Mbaud hung the CH343 driver.
+
+What runs in real time over USB (all byte-exact on the laptop):
+- **Lossless at 12 fps**, verified on Finnmark, the largest output: 79.63 s for a 79.67 s capture, backlog <= 1 line, send buffer <= 53 KB.
+  - The limit is the USB link: Finnmark 12.9 fps, Doha 13.5, Palliser 13.7, Santarem 14.0, Erie 22.
+- **Max error 8 at 22 fps**: the USB keeps up, but the encoder ends 1-3% behind (Doha 44.0 s, Finnmark 44.65 s for 43.45 s) because USB servicing takes the last CPU cycles. Tuning possible.
+- **18 fps**: max error >= 4 comfortably; max error 2 at the USB limit.
+
+Planned implementation:
+- A small local Python server on the laptop serves the page.
+- It reads the ESP's USB port (frames `A5 5A len seq payload`) and the UART (commands, statistics), and feeds the stream to a streaming version of the C decoder.
+- It sends the browser display rows and statistics over a WebSocket, and can confirm live that the stream is byte-exact.
+
+Display of the 120-band data (wavelengths 387.8-802.5 nm, 3.48 nm steps, from `metadata/corrections/wavelengths` in the L1a files):
+- **True colour** (default): R = band 72 (640.8 nm), G = band 46 (550.2 nm), B = band 22 (465.8 nm), each averaged over ~5 neighbouring bands.
+- Optional: **NIR false colour** (NIR / red / green: vegetation bright red) and **single band** (greyscale, band slider).
+- Raw counts, so each channel is stretched to its 2nd-98th percentile. The stretch is computed from the reference and applied identically to both panels.
+- **Error heatmap**: per pixel, the maximum absolute error over all 120 bands, scale 0..m, single-hue ramp, toggle on/off. RGB shows only 3 bands and errors <= 32 on values up to ~36,000 are invisible, so the heatmap is what shows the near-lossless error.
+
+If a setting is faster than the link or CPU allows, no data is lost (the SD reader waits); the statistics show how far behind real time the run is.
+
 ---
 
 ## 6. The custom compressor (HSC): design and laptop results

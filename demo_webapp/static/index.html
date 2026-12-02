@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HYPSO-1 Live Compression</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>HYPSO-1 on an ESP32-S3</h1>
+    <p class="sub">Real-time line-free compression (A3, two cores) of a 120-band hyperspectral capture read from SD,
+      streamed over USB, decoded and checked on this laptop.</p>
+  </div>
+  <span id="conn" class="pill">connecting…</span>
+</header>
+
+<section class="controls">
+  <label>Capture <select id="capture"></select> <span class="hint" id="size">original 156.94 MB</span></label>
+  <label>Error bound <select id="abs"></select></label>
+  <label>Frame rate <input type="number" id="fps" min="1" max="30" step="1" value="12"> fps
+    <span class="hint" id="fps-hint"></span></label>
+  <label>View
+    <select id="view">
+      <option value="true">True colour</option>
+      <option value="nir">NIR false colour</option>
+    </select>
+  </label>
+  <label class="check"><input type="checkbox" id="heat" checked> Error heatmap</label>
+  <label>Metric
+    <select id="metric">
+      <option value="sam">Spectral angle (SAM)</option>
+      <option value="mean">Mean |error|</option>
+      <option value="max">Max |error| (bound check)</option>
+    </select>
+  </label>
+  <label>Opacity <input type="range" id="opacity" min="10" max="100" value="85"></label>
+  <button id="run">Run</button>
+  <button id="stop" class="secondary" disabled>Stop</button>
+  <span id="phase" class="phase"></span>
+</section>
+
+<main>
+  <section class="images">
+    <figure>
+      <figcaption>Reference <span class="muted">(laptop copy of the capture)</span></figcaption>
+      <div class="frame"><canvas id="ref" width="684" height="956"></canvas></div>
+    </figure>
+    <figure>
+      <figcaption>Decoded from the ESP32 stream <span class="muted" id="bands"></span></figcaption>
+      <div class="frame">
+        <canvas id="dec" width="684" height="956"></canvas>
+        <canvas id="err" width="684" height="956"></canvas>
+      </div>
+      <div class="legend" id="legend">
+        <span id="lg-name">spectral angle</span><span id="lg-lo">0</span><div class="ramp"></div><span id="lg-hi">–</span>
+      </div>
+      <div class="legend-note muted" id="lg-note"></div>
+    </figure>
+  </section>
+
+  <section class="stats">
+    <div class="progress"><div id="bar"></div></div>
+    <div class="cards">
+      <article>
+        <h2>Progress and real time</h2>
+        <dl id="s-rt"></dl>
+      </article>
+      <article>
+        <h2>Compression</h2>
+        <dl id="s-comp"></dl>
+      </article>
+      <article>
+        <h2>CPU (ESP32-S3, 2 × 240 MHz)</h2>
+        <div id="cores"></div>
+        <dl id="s-cpu"></dl>
+        <table id="tasks"><thead><tr><th>task</th><th>% of a core</th></tr></thead><tbody></tbody></table>
+      </article>
+      <article>
+        <h2>Memory</h2>
+        <dl id="s-mem"></dl>
+      </article>
+      <article>
+        <h2>Verification on the laptop</h2>
+        <dl id="s-ver"></dl>
+      </article>
+    </div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

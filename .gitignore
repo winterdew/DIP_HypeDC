@@ -1,3 +1,6 @@
 prev/
 dataset/
 *.exe
+results/wifi_test
+results/wired_test/
+__pycache__
